@@ -1,0 +1,23 @@
+{
+  "rotten food": {
+	"name": "Гниль",
+	"description": "Когда-то оно было съедобным. По крайней мере вам так кажется",
+	"icon": "item_thing.png",
+	"stackable": true,
+	"quantity": 1,
+  },
+  "sleeping pill": {
+	"name": "Снотворное",
+	"description": "Использовать, когда голова окончательное откажется ложиться спать",
+	"icon": "item_thing.png",
+	"stackable": true,
+	"quantity": 1,
+  },
+  "water": {
+	"name": "Вода",
+	"description": "Прохладная, освежающая. Люди умирают без этой штуки",
+	"icon": "item_thing.png",
+	"stackable": true,
+	"quantity": 1,
+  }
+}

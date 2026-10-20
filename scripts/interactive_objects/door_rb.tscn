@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://c500ilfeuxyjh"]
+
+[ext_resource type="Texture2D" uid="uid://dv40raxow1rot" path="res://assets/movable_objects/door.png" id="1_bb53p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_57qmd"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_57qmd"]
+radius = 6.990121
+height = 105.97604
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_g4v7s"]
+cull_mode = 1
+polygon = PackedVector2Array(6, -8, 1, -4, 1, 4, 5, 8, 132, 9, 134, 8, 134, 6, 134, -4, 131, -7)
+
+[node name="Door" type="Node2D" unique_id=72268493]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=589217157]
+position = Vector2(8, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=38767127]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_57qmd")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=387254998 groups=["movable_objects"]]
+position = Vector2(-137, -1)
+mass = 0.1
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D" unique_id=354237693]
+position = Vector2(68.99999, -1.0000002)
+scale = Vector2(0.44904456, 0.47499996)
+texture = ExtResource("1_bb53p")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=41046581]
+position = Vector2(67.99999, -3.5762787e-07)
+rotation = 1.5803567
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("CapsuleShape2D_57qmd")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="RigidBody2D" unique_id=2109220061]
+occluder = SubResource("OccluderPolygon2D_g4v7s")
+
+[node name="PinJoint2D" type="PinJoint2D" parent="." unique_id=450997502]
+position = Vector2(0, -1)
+node_a = NodePath("../StaticBody2D")
+node_b = NodePath("../RigidBody2D")

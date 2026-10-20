@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bmwyq313ps51l"]
+
+[ext_resource type="Texture2D" uid="uid://cmhsp5jq5qfky" path="res://assets/movable_objects/chair.png" id="1_tey1p"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 43.011627
+
+[node name="Chair_1_RB" type="RigidBody2D" unique_id=543882716 groups=["movable_objects"]]
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=408281068]
+shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1825551911]
+position = Vector2(-3.8146973e-06, 2.0000038)
+scale = Vector2(0.4813665, 0.48136646)
+texture = ExtResource("1_tey1p")

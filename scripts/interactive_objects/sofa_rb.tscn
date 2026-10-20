@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cwqssveyvjibu"]
+
+[ext_resource type="Texture2D" uid="uid://d27ayqpfn15bk" path="res://assets/movable_objects/sofa.png" id="1_042nr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(281, 128)
+
+[node name="Sofa_RB" type="RigidBody2D" unique_id=1669989459 groups=["movable_objects"]]
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1114972328]
+position = Vector2(-0.5, -1)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1383822658]
+position = Vector2(1.5258789e-05, -2.9999924)
+scale = Vector2(0.39090908, 0.3909091)
+texture = ExtResource("1_042nr")

@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cqdyyjxwjc34o"]
+
+[ext_resource type="Script" uid="uid://bi6o5vn413dka" path="res://scripts/inventory_staff/drag_preview.gd" id="1_dhq2h"]
+
+[node name="DragPreview" type="Control" unique_id=1505941651]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_dhq2h")
+
+[node name="Item" type="Control" parent="." unique_id=20800758]
+layout_mode = 1
+
+[node name="ItemIcon" type="TextureRect" parent="Item" unique_id=361817250]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.0
+offset_top = -60.0
+offset_right = 60.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 2
+
+[node name="LabelQuantity" type="Label" parent="Item" unique_id=1309728937]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+horizontal_alignment = 2

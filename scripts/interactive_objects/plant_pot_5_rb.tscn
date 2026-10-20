@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cs1jmxshtcwxb"]
+
+[ext_resource type="Texture2D" uid="uid://dknrk6g0yrp6w" path="res://assets/movable_objects/plant_pot_5.png" id="1_tndvt"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 25.079872
+
+[node name="Plant_pot_5_RB" type="RigidBody2D" unique_id=461742054]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2121174401]
+shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1264176508]
+scale = Vector2(0.5333333, 0.53333336)
+texture = ExtResource("1_tndvt")

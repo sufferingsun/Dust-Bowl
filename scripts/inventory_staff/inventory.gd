@@ -1,0 +1,36 @@
+extends Node
+
+signal items_changed(indexes)
+
+var cols: int = 6
+var rows: int = 1
+var slots: int = cols * rows
+var items: Array = []
+
+func _ready():
+	for i in range(slots):
+		items.append({})
+	items[0] = JsonRead.get_item_by_key("rotten food")
+	items[1] = JsonRead.get_item_by_key("rotten food")
+	items[2] = JsonRead.get_item_by_key("rotten food")
+	items[3]  =JsonRead.get_item_by_key("sleeping pill")
+	print(items)
+
+func set_item(index, item):
+	var previos_item = items[index]
+	items[index] = item
+	items_changed.emit([index])
+	return previos_item
+
+func remove_item(index):
+	var previos_item = items[index].duplicate()
+	items[index].clear()
+	items_changed.emit([index])
+	return previos_item
+
+func set_item_quantity(index, amount):
+	items[index].quantity += amount
+	if items[index].quantity <= 0:
+		remove_item(index)
+	else:
+		items_changed.emit([index])

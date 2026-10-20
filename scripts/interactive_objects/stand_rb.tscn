@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bwe2kwtmoy200"]
+
+[ext_resource type="Texture2D" uid="uid://ceo16wvm8ss3u" path="res://assets/movable_objects/stand.png" id="1_w01k4"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 38.052597
+
+[node name="Stand_RB" type="RigidBody2D" unique_id=441788122 groups=["movable_objects"]]
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=570733628]
+shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=849227243]
+position = Vector2(0, 2)
+scale = Vector2(0.4862069, 0.4862069)
+texture = ExtResource("1_w01k4")

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://5qxa7em78efn"]
+
+[ext_resource type="Texture2D" uid="uid://xx7axfwljy43" path="res://assets/movable_objects/plant_pot_4.png" id="1_mg03a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(104, 36)
+
+[node name="Plant_pot_4_RB" type="RigidBody2D" unique_id=630173990]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1027994220]
+position = Vector2(3, -1)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2104083668]
+position = Vector2(1, 0)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_mg03a")

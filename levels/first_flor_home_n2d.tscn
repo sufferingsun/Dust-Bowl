@@ -1,0 +1,159 @@
+[gd_scene format=3 uid="uid://cefj5u4s0horn"]
+
+[ext_resource type="PackedScene" uid="uid://cv3jinmtqeycd" path="res://levels/first_flor_layout_tr.tscn" id="1_0k4m8"]
+[ext_resource type="PackedScene" uid="uid://bsp7ql5q4tl2q" path="res://scripts/main_character/main_character_cb.tscn" id="2_icjlt"]
+[ext_resource type="PackedScene" uid="uid://bynw2fjytnu8x" path="res://scripts/interactive_objects/plant_pot_1_rb.tscn" id="3_vbm7x"]
+[ext_resource type="PackedScene" uid="uid://desn45wxdpsqt" path="res://scripts/interactive_objects/plant_pot_2_rb.tscn" id="4_0cpi0"]
+[ext_resource type="PackedScene" uid="uid://dsps7a3kqun5v" path="res://scripts/interactive_objects/plant_pot_3_rb.tscn" id="5_150qe"]
+[ext_resource type="PackedScene" uid="uid://5qxa7em78efn" path="res://scripts/interactive_objects/plant_pot_4_rb.tscn" id="6_5tlfm"]
+[ext_resource type="PackedScene" uid="uid://cs1jmxshtcwxb" path="res://scripts/interactive_objects/plant_pot_5_rb.tscn" id="7_1gwac"]
+[ext_resource type="PackedScene" uid="uid://doxhspx7edep8" path="res://scripts/interactive_objects/plant_pot_6_rb.tscn" id="8_xd3ca"]
+[ext_resource type="PackedScene" uid="uid://7yow2gdsk81j" path="res://scripts/interactive_objects/armchair_rb.tscn" id="9_ojosu"]
+[ext_resource type="PackedScene" uid="uid://cwqssveyvjibu" path="res://scripts/interactive_objects/sofa_rb.tscn" id="10_35ffk"]
+[ext_resource type="PackedScene" uid="uid://bwe2kwtmoy200" path="res://scripts/interactive_objects/stand_rb.tscn" id="11_0dfjf"]
+[ext_resource type="PackedScene" uid="uid://bmwyq313ps51l" path="res://scripts/interactive_objects/chair_1_rb.tscn" id="12_6c66q"]
+[ext_resource type="PackedScene" uid="uid://d06p42halyuyn" path="res://scripts/interactive_objects/table_rb.tscn" id="13_7crgv"]
+[ext_resource type="PackedScene" uid="uid://c500ilfeuxyjh" path="res://scripts/interactive_objects/door_rb.tscn" id="14_ruvl5"]
+[ext_resource type="PackedScene" uid="uid://gppuds0bklep" path="res://scripts/inventory_staff/inventory.tscn" id="15_icjlt"]
+[ext_resource type="Script" uid="uid://det44otb48qua" path="res://scripts/world_work/day_night_cycle.gd" id="15_s77bt"]
+
+[sub_resource type="GDScript" id="GDScript_cg0bk"]
+script/source = "extends Node
+
+const UI_MENU_SCENE := preload(\"res://scripts/main_character/character_parameters.tscn\")
+
+var ui_menu: Control
+
+func _ready() -> void:
+	ui_menu = UI_MENU_SCENE.instantiate()
+	add_child(ui_menu)
+	ui_menu.visible = false
+	ui_menu.top_level = true 
+
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed(\"Toggle_menu\"):
+		ui_menu.visible = !ui_menu.visible
+
+func _process(delta: float) -> void:
+	pass
+"
+
+[node name="First_flor_home_N2D" type="Node2D" unique_id=998737668]
+
+[node name="First_flor_layout_TR" parent="." unique_id=1602476774 instance=ExtResource("1_0k4m8")]
+offset_left = 11.0
+offset_top = -2.0
+offset_right = 1694.4131
+offset_bottom = 1079.0
+
+[node name="MainCharacterCB" parent="." unique_id=882142100 instance=ExtResource("2_icjlt")]
+position = Vector2(877, 1141)
+rotation = 4.6861916
+
+[node name="Plant_pot_1_RB" parent="." unique_id=1642221887 instance=ExtResource("3_vbm7x")]
+position = Vector2(764, 152)
+
+[node name="Plant_pot_2_RB" parent="." unique_id=213329539 groups=["movable_objects"] instance=ExtResource("4_0cpi0")]
+position = Vector2(826, 111.999985)
+rotation = -0.2927843
+mass = 0.218
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="Plant_pot_3_RB" parent="." unique_id=927229888 groups=["movable_objects"] instance=ExtResource("5_150qe")]
+position = Vector2(1035, 143)
+mass = 0.367
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="Plant_pot_4_RB" parent="." unique_id=630173990 groups=["movable_objects"] instance=ExtResource("6_5tlfm")]
+position = Vector2(905, 69)
+mass = 0.293
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="Plant_pot_5_RB" parent="." unique_id=461742054 groups=["movable_objects"] instance=ExtResource("7_1gwac")]
+position = Vector2(981, 111)
+mass = 0.218
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="Plant_pot_6_RB" parent="." unique_id=1822073147 groups=["movable_objects"] instance=ExtResource("8_xd3ca")]
+position = Vector2(925, 146)
+mass = 0.218
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="Armchair_1_RB" parent="." unique_id=543186670 groups=["movable_objects"] instance=ExtResource("9_ojosu")]
+position = Vector2(565, 768)
+rotation = 0.16046518
+mass = 2.829
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="Armchair_2_RB" parent="." unique_id=1809417033 groups=["movable_objects"] instance=ExtResource("9_ojosu")]
+position = Vector2(571, 400)
+rotation = -3.1415925
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="Sofa_RB" parent="." unique_id=1669989459 instance=ExtResource("10_35ffk")]
+position = Vector2(367.00003, 601)
+rotation = 1.5624064
+mass = 3.282
+
+[node name="Stand_RB" parent="." unique_id=441788122 instance=ExtResource("11_0dfjf")]
+position = Vector2(411, 410)
+
+[node name="Chair_1_RB" parent="." unique_id=543882716 instance=ExtResource("12_6c66q")]
+position = Vector2(1575, 948)
+rotation = -0.5725844
+mass = 0.5
+
+[node name="Chair_2_RB" parent="." unique_id=1485824367 instance=ExtResource("12_6c66q")]
+position = Vector2(1464, 946)
+mass = 0.5
+
+[node name="Chair_3_RB" parent="." unique_id=734423347 instance=ExtResource("12_6c66q")]
+position = Vector2(1572.0001, 682.00006)
+rotation = -2.990528
+mass = 0.5
+
+[node name="Chair_4_RB" parent="." unique_id=686441098 instance=ExtResource("12_6c66q")]
+position = Vector2(1447.9999, 688.9999)
+rotation = 2.7002406
+mass = 0.5
+
+[node name="Table_RB" parent="." unique_id=1299495768 instance=ExtResource("13_7crgv")]
+position = Vector2(1499, 814)
+mass = 4.758
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="Door1" parent="." unique_id=72268493 instance=ExtResource("14_ruvl5")]
+position = Vector2(935, 1023)
+
+[node name="Door2" parent="." unique_id=898576176 instance=ExtResource("14_ruvl5")]
+position = Vector2(1645.9999, 208)
+rotation = -1.5886806
+
+[node name="Ui" type="CanvasLayer" parent="." unique_id=1360232440]
+
+[node name="Character_parameters_N2D" type="Node2D" parent="Ui" unique_id=2117816074]
+script = SubResource("GDScript_cg0bk")
+
+[node name="Inventory" parent="Ui" unique_id=1096087335 instance=ExtResource("15_icjlt")]
+visible = false
+
+[node name="Day_Night_Cycle" type="CanvasModulate" parent="." unique_id=2006810566]
+script = ExtResource("15_s77bt")
+
+[editable path="Ui/Inventory"]

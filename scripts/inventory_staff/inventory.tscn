@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://gppuds0bklep"]
+
+[ext_resource type="Script" uid="uid://c8gb7olcccml8" path="res://scripts/inventory_staff/inventory_handler.gd" id="1_qkib1"]
+[ext_resource type="PackedScene" uid="uid://cqdyyjxwjc34o" path="res://scripts/inventory_staff/drag_preview.tscn" id="2_ffbm0"]
+[ext_resource type="Script" uid="uid://ba68i02psfvrx" path="res://scripts/inventory_staff/inventory_menu.gd" id="2_sskjm"]
+[ext_resource type="PackedScene" uid="uid://b0pai5s7hdagx" path="res://scripts/inventory_staff/inventory_tooltip.tscn" id="4_05n5k"]
+[ext_resource type="Script" uid="uid://bn0ev3yqtlmsm" path="res://scripts/inventory_staff/tooltip.gd" id="5_j50me"]
+
+[node name="Inventory" type="Control" unique_id=1096087335]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qkib1")
+
+[node name="InventoryContainer" type="PanelContainer" parent="." unique_id=1833680]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 256.0
+offset_top = -104.0
+offset_right = -256.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="InventoryMenu" type="GridContainer" parent="InventoryContainer" unique_id=213430579]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("2_sskjm")
+
+[node name="DragPreview" parent="InventoryContainer" unique_id=914450781 instance=ExtResource("2_ffbm0")]
+layout_mode = 2
+
+[node name="InventoryTooltip" parent="InventoryContainer" unique_id=2079097853 instance=ExtResource("4_05n5k")]
+visible = false
+layout_mode = 2
+script = ExtResource("5_j50me")
