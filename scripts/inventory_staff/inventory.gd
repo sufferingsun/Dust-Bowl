@@ -14,6 +14,7 @@ func _ready():
 	items[1] = JsonRead.get_item_by_key("rotten food")
 	items[2] = JsonRead.get_item_by_key("rotten food")
 	items[3]  =JsonRead.get_item_by_key("sleeping pill")
+	items[4]  =JsonRead.get_item_by_key("water")
 	print(items)
 
 func set_item(index, item):
