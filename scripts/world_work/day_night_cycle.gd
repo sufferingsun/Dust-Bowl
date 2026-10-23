@@ -5,7 +5,7 @@ extends CanvasModulate
 @export var hours_per_nighttime: int = 12
 
 @export var seconds_per_hour: float = 10.0
-@export var starting_hour: int = 18
+@export var starting_hour: int = 6
 
 @export var day_color: Color = Color(1, 1, 1)
 @export var night_color: Color = Color(0.1, 0.1, 0.2)
@@ -16,6 +16,11 @@ var total_day_length: float = 0.0
 func _ready():
 	total_day_length = hours_per_daytime + hours_per_nighttime
 	time_in_hours = fmod(starting_hour, total_day_length)
+	Events.player_alive.connect(_on_player_alive)
+
+func _on_player_alive() -> void:
+	time_in_hours = starting_hour
+	#возможно временное решение. Проблема: когда рестартим после смерти штуки не возобнавляются
 
 func _process(delta: float) -> void:
 	time_in_hours += delta / seconds_per_hour
@@ -43,6 +48,3 @@ func get_current_minute() -> int:
 	
 func is_daytime() -> bool:
 	return time_in_hours < hours_per_daytime
-	
-	
-	

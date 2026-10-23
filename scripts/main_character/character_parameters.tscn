@@ -22,7 +22,8 @@ offset_left = 384.0
 offset_top = 192.0
 offset_right = 768.0
 offset_bottom = 219.0
-value = 100.0
+max_value = 1000.0
+value = 1000.0
 script = ExtResource("2_4gofc")
 
 [node name="Hp_L" type="Label" parent="Hp_PB" unique_id=939683215]

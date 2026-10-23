@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dq4birv4nffep"]
+
+[ext_resource type="Script" uid="uid://0kviy71xxrso" path="res://scripts/world_work/death_ui.gd" id="1_yguxg"]
+
+[node name="Death_UI" type="Control" unique_id=547003590]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yguxg")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=675389669]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.34117648, 0.35686275, 0.39215687, 0.32941177)
+
+[node name="Label" type="Label" parent="." unique_id=1961592778]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -150.5
+offset_right = 128.0
+offset_bottom = -95.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 40
+text = "Вы умерли :)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Restart_button" type="Button" parent="." unique_id=484668751]
+process_mode = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -92.0
+offset_top = -30.0
+offset_right = 92.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Начать заново"
+
+[connection signal="pressed" from="Restart_button" to="." method="_on_restart_button_pressed"]
