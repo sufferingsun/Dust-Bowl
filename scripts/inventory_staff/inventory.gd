@@ -15,7 +15,6 @@ func _ready():
 	items[2] = JsonRead.get_item_by_key("rotten food")
 	items[3] = JsonRead.get_item_by_key("sleeping pill")
 	items[4] = JsonRead.get_item_by_key("water")
-	print(items)
 	Events.player_alive.connect(_on_player_alive)
 
 func _on_player_alive():

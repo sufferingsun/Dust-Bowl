@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Dust Bowl"
-run/main_scene="res://levels/first_flor_home_n2d.tscn"
+run/main_scene="uid://cefj5u4s0horn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
 [autoload]

@@ -1,17 +1,5 @@
 extends Control
 
-#пока мусор
-@export var max_hp = 100
-@export var min_hp = 0
-
-@export var max_hunger = 100
-@export var min_hunger = 0
-
-@export var max_thirst = 100
-@export var min_thirst = 0
-
-@export var max_sanity = 100
-@export var min_sanity = 0
 
 func _process(_delta: float) -> void:
 	var my_label = $Time

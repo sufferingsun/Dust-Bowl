@@ -3,13 +3,37 @@
 [ext_resource type="Script" uid="uid://72im7xbrk6qc" path="res://scripts/main_character/main_character_cb.gd" id="1_2f0cb"]
 [ext_resource type="Texture2D" uid="uid://cuwdnuae6lc3r" path="res://assets/characters/персонаж.png" id="2_qmqhl"]
 [ext_resource type="Texture2D" uid="uid://c8b2lsf0ycq8t" path="res://assets/characters/Конуссвета.png" id="3_qmqhl"]
+[ext_resource type="PackedScene" uid="uid://gppuds0bklep" path="res://scripts/inventory_staff/inventory.tscn" id="4_5qlth"]
+[ext_resource type="PackedScene" uid="uid://dq4birv4nffep" path="res://levels/death_ui.tscn" id="5_shbty"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yf5fn"]
 radius = 23.021591
 height = 86.01297
 
+[sub_resource type="GDScript" id="GDScript_rfjj2"]
+script/source = "extends Node
+
+const UI_MENU_SCENE := preload(\"res://scripts/main_character/character_parameters.tscn\")
+
+var ui_menu: Control
+
+func _ready() -> void:
+	ui_menu = UI_MENU_SCENE.instantiate()
+	add_child(ui_menu)
+	ui_menu.visible = false
+	ui_menu.top_level = true 
+
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed(\"Toggle_menu\"):
+		ui_menu.visible = !ui_menu.visible
+
+func _process(delta: float) -> void:
+	pass
+"
+
 [node name="MainCharacterCB" type="CharacterBody2D" unique_id=882142100]
 rotation = -3.1441407
+collision_layer = 17
 script = ExtResource("1_2f0cb")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1480893417]
@@ -32,3 +56,16 @@ scale = Vector2(0.4008976, 0.36532536)
 color = Color(0.5211406, 0.5211406, 0.5211405, 1)
 shadow_enabled = true
 texture = ExtResource("3_qmqhl")
+
+[node name="Ui" type="CanvasLayer" parent="." unique_id=1651212473]
+
+[node name="Character_parameters_N2D" type="Node2D" parent="Ui" unique_id=650792184]
+script = SubResource("GDScript_rfjj2")
+
+[node name="Inventory" parent="Ui" unique_id=1096087335 instance=ExtResource("4_5qlth")]
+visible = false
+
+[node name="Death_UI" parent="Ui" unique_id=547003590 instance=ExtResource("5_shbty")]
+visible = false
+
+[editable path="Ui/Inventory"]

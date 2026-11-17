@@ -14,30 +14,8 @@
 [ext_resource type="PackedScene" uid="uid://bmwyq313ps51l" path="res://scripts/interactive_objects/chair_1_rb.tscn" id="12_6c66q"]
 [ext_resource type="PackedScene" uid="uid://d06p42halyuyn" path="res://scripts/interactive_objects/table_rb.tscn" id="13_7crgv"]
 [ext_resource type="PackedScene" uid="uid://c500ilfeuxyjh" path="res://scripts/interactive_objects/door_rb.tscn" id="14_ruvl5"]
-[ext_resource type="PackedScene" uid="uid://gppuds0bklep" path="res://scripts/inventory_staff/inventory.tscn" id="15_icjlt"]
 [ext_resource type="Script" uid="uid://det44otb48qua" path="res://scripts/world_work/day_night_cycle.gd" id="15_s77bt"]
-[ext_resource type="PackedScene" uid="uid://dq4birv4nffep" path="res://levels/death_ui.tscn" id="16_vbm7x"]
-
-[sub_resource type="GDScript" id="GDScript_cg0bk"]
-script/source = "extends Node
-
-const UI_MENU_SCENE := preload(\"res://scripts/main_character/character_parameters.tscn\")
-
-var ui_menu: Control
-
-func _ready() -> void:
-	ui_menu = UI_MENU_SCENE.instantiate()
-	add_child(ui_menu)
-	ui_menu.visible = false
-	ui_menu.top_level = true 
-
-func _input(event: InputEvent) -> void:
-	if event.is_action_pressed(\"Toggle_menu\"):
-		ui_menu.visible = !ui_menu.visible
-
-func _process(delta: float) -> void:
-	pass
-"
+[ext_resource type="PackedScene" uid="uid://cxpfph5rmcymd" path="res://scripts/world_work/change_place.tscn" id="18_0cpi0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(1588, 929)
@@ -54,7 +32,7 @@ offset_right = 1694.4131
 offset_bottom = 1079.0
 
 [node name="MainCharacterCB" parent="." unique_id=882142100 instance=ExtResource("2_icjlt")]
-position = Vector2(877, 1141)
+position = Vector2(937.99994, 478)
 rotation = 4.6861916
 
 [node name="Plant_pot_1_RB" parent="." unique_id=1642221887 instance=ExtResource("3_vbm7x")]
@@ -152,17 +130,6 @@ position = Vector2(935, 1023)
 position = Vector2(1645.9999, 208)
 rotation = -1.5886806
 
-[node name="Ui" type="CanvasLayer" parent="." unique_id=1360232440]
-
-[node name="Character_parameters_N2D" type="Node2D" parent="Ui" unique_id=2117816074]
-script = SubResource("GDScript_cg0bk")
-
-[node name="Inventory" parent="Ui" unique_id=1096087335 instance=ExtResource("15_icjlt")]
-visible = false
-
-[node name="Death_UI" parent="Ui" unique_id=547003590 instance=ExtResource("16_vbm7x")]
-visible = false
-
 [node name="Day_Night_Cycle" type="CanvasModulate" parent="." unique_id=2006810566]
 script = ExtResource("15_s77bt")
 
@@ -177,4 +144,6 @@ shape = SubResource("RectangleShape2D_g4v7s")
 visible = false
 shape = SubResource("ConvexPolygonShape2D_yf5fn")
 
-[editable path="Ui/Inventory"]
+[node name="ChangePlace" parent="Dust_Storm" unique_id=535425412 instance=ExtResource("18_0cpi0")]
+position = Vector2(934, 738)
+next_place = "uid://csddilyo7idq0"

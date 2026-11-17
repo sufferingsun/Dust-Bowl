@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://csddilyo7idq0"]
+
+[ext_resource type="PackedScene" uid="uid://bh5q27dcdorh3" path="res://levels/second_flor_layout_tr.tscn" id="1_0gysr"]
+[ext_resource type="PackedScene" uid="uid://bsp7ql5q4tl2q" path="res://scripts/main_character/main_character_cb.tscn" id="2_eh6ix"]
+[ext_resource type="Script" uid="uid://det44otb48qua" path="res://scripts/world_work/day_night_cycle.gd" id="5_ftwbu"]
+[ext_resource type="PackedScene" uid="uid://cxpfph5rmcymd" path="res://scripts/world_work/change_place.tscn" id="6_sxyy3"]
+
+[node name="Second_flor_home_N2D" type="Node2D" unique_id=327210602]
+
+[node name="Second_flor_layout_TR" parent="." unique_id=729653023 instance=ExtResource("1_0gysr")]
+
+[node name="MainCharacterCB" parent="." unique_id=882142100 instance=ExtResource("2_eh6ix")]
+position = Vector2(686.99994, 725)
+rotation = -4.66906
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="Day_Night_Cycle" type="CanvasModulate" parent="." unique_id=1590552173]
+script = ExtResource("5_ftwbu")
+
+[node name="ChangePlace" parent="." unique_id=535425412 instance=ExtResource("6_sxyy3")]
+position = Vector2(689, 467)
+next_place = "uid://cefj5u4s0horn"
