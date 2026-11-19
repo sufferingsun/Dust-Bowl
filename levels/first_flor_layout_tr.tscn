@@ -32,12 +32,6 @@ size = Vector2(176.93579, 204.28473)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wgxnn"]
 size = Vector2(36.002502, 62.02542)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_avnxn"]
-size = Vector2(119.97925, 57.180603)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_qssos"]
-size = Vector2(98.08368, 44.954193)
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0hol4"]
 size = Vector2(38.007385, 105.00979)
 
@@ -63,19 +57,13 @@ size = Vector2(145.0694, 36.867104)
 size = Vector2(147.94193, 33.508812)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vfslc"]
-size = Vector2(128.98312, 116.00978)
+size = Vector2(26.002792, 116.00978)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1me0x"]
 size = Vector2(163.99951, 25.221558)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_3nlwh"]
-size = Vector2(102.00409, 78.004875)
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_q6r6c"]
 size = Vector2(532.9676, 100.63925)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_y7dx2"]
-size = Vector2(226.03506, 70.99469)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_86u1j"]
 size = Vector2(245.52483, 25.29422)
@@ -91,12 +79,6 @@ size = Vector2(145.47665, 40.164032)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4401d"]
 size = Vector2(31.614532, 306.272)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_30ykg"]
-size = Vector2(41.534027, 179.007)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_1xlm3"]
-size = Vector2(170.08092, 71.791306)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6nedb"]
 size = Vector2(41.995193, 696.86694)
@@ -223,6 +205,27 @@ polygon = PackedVector2Array(1116.9722, 353.0879, 1225.972, 354.09647, 1226.9658
 cull_mode = 1
 polygon = PackedVector2Array(1379.972, 355.10858, 1378.9657, 435.10852, 1610.9656, 437.12677, 1610.972, 355.12677)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fcnqv"]
+size = Vector2(103.99942, 121.50189)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5t7ve"]
+size = Vector2(108.99795, 73.508224)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tj0o4"]
+size = Vector2(228.4967, 72.01031)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cstru"]
+size = Vector2(165.9968, 62.506565)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lafps"]
+size = Vector2(94.994644, 32.003883)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f8a8y"]
+size = Vector2(42.996483, 178.99991)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5e1nt"]
+size = Vector2(116.49674, 56.50416)
+
 [node name="first_flor_layout_TR" type="TextureRect" unique_id=1602476774]
 offset_left = 17.0
 offset_top = 100.0
@@ -276,14 +279,6 @@ shape = SubResource("RectangleShape2D_33x8s")
 position = Vector2(-488.55118, -203.25314)
 shape = SubResource("RectangleShape2D_wgxnn")
 
-[node name="CollisionShape2D11" type="CollisionShape2D" parent="StaticBody2D" unique_id=1799293958]
-position = Vector2(-546.8465, -467.85812)
-shape = SubResource("RectangleShape2D_avnxn")
-
-[node name="CollisionShape2D12" type="CollisionShape2D" parent="StaticBody2D" unique_id=675064064]
-position = Vector2(-558.67957, -542.91254)
-shape = SubResource("RectangleShape2D_qssos")
-
 [node name="CollisionShape2D13" type="CollisionShape2D" parent="StaticBody2D" unique_id=1115833193]
 position = Vector2(-493.57083, -572.76715)
 shape = SubResource("RectangleShape2D_0hol4")
@@ -320,25 +315,17 @@ position = Vector2(-582.4867, -217.1883)
 shape = SubResource("RectangleShape2D_0e48y")
 
 [node name="CollisionShape2D22" type="CollisionShape2D" parent="StaticBody2D" unique_id=2072922998]
-position = Vector2(-837.12976, -142.13232)
+position = Vector2(-888.61993, -142.13232)
 shape = SubResource("RectangleShape2D_vfslc")
 
 [node name="CollisionShape2D23" type="CollisionShape2D" parent="StaticBody2D" unique_id=570774726]
 position = Vector2(-690.599, -553.1891)
 shape = SubResource("RectangleShape2D_1me0x")
 
-[node name="CollisionShape2D25" type="CollisionShape2D" parent="StaticBody2D" unique_id=2040145729]
-position = Vector2(-953.5946, -163.43555)
-shape = SubResource("RectangleShape2D_3nlwh")
-
 [node name="CollisionShape2D24" type="CollisionShape2D" parent="StaticBody2D" unique_id=2073173130]
 position = Vector2(-1167.6747, 75.353516)
 rotation = 0.001956721
 shape = SubResource("RectangleShape2D_q6r6c")
-
-[node name="CollisionShape2D26" type="CollisionShape2D" parent="StaticBody2D" unique_id=33193206]
-position = Vector2(-1282.5933, -169.76361)
-shape = SubResource("RectangleShape2D_y7dx2")
 
 [node name="CollisionShape2D27" type="CollisionShape2D" parent="StaticBody2D" unique_id=590046149]
 position = Vector2(-893.6991, -213.68372)
@@ -359,14 +346,6 @@ shape = SubResource("RectangleShape2D_iynku")
 [node name="CollisionShape2D31" type="CollisionShape2D" parent="StaticBody2D" unique_id=671678457]
 position = Vector2(-624.2605, -386.4751)
 shape = SubResource("RectangleShape2D_4401d")
-
-[node name="CollisionShape2D32" type="CollisionShape2D" parent="StaticBody2D" unique_id=1450351364]
-position = Vector2(-834.8439, -545.6247)
-shape = SubResource("RectangleShape2D_30ykg")
-
-[node name="CollisionShape2D33" type="CollisionShape2D" parent="StaticBody2D" unique_id=537611344]
-position = Vector2(-896.3269, -262.39417)
-shape = SubResource("RectangleShape2D_1xlm3")
 
 [node name="CollisionShape2D34" type="CollisionShape2D" parent="StaticBody2D" unique_id=1591844130]
 position = Vector2(-1416.7036, -456.17206)
@@ -497,3 +476,55 @@ occluder = SubResource("OccluderPolygon2D_4tc6x")
 
 [node name="LightOccluder2D10" type="LightOccluder2D" parent="shadows_for_static_obgects" unique_id=1662491111]
 occluder = SubResource("OccluderPolygon2D_5ufpw")
+
+[node name="inventory_zones" type="Node2D" parent="." unique_id=1840886939]
+
+[node name="plant_box_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=342481440 groups=["inventory_objects"]]
+position = Vector2(1046.9707, 372.08237)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/plant_box_SB2" unique_id=527169075]
+position = Vector2(-7.0004883, 5.750366)
+shape = SubResource("RectangleShape2D_fcnqv")
+debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="fringe_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1146054175 groups=["inventory_objects"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/fringe_SB2" unique_id=740258626]
+position = Vector2(1171.4681, 397.84604)
+shape = SubResource("RectangleShape2D_5t7ve")
+debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="kitchen_cupboard_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1398717412 groups=["inventory_objects"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/kitchen_cupboard_SB2" unique_id=1967044931]
+position = Vector2(1496.7194, 396.11432)
+shape = SubResource("RectangleShape2D_tj0o4")
+debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="wardrobe_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1597145401 groups=["inventory_objects"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_SB2" unique_id=656044999]
+position = Vector2(1113.9617, 492.83478)
+shape = SubResource("RectangleShape2D_cstru")
+debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="cabinet_hallway_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1809243329 groups=["inventory_objects"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/cabinet_hallway_SB2" unique_id=454040712]
+position = Vector2(777.9374, 772.0599)
+shape = SubResource("RectangleShape2D_lafps")
+debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="cabinet_dinning_room_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=378176883 groups=["inventory_objects"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/cabinet_dinning_room_SB2" unique_id=1043677150]
+position = Vector2(1050.4435, 778.5829)
+shape = SubResource("RectangleShape2D_f8a8y")
+debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="for_firewood_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1214159790 groups=["inventory_objects"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/for_firewood_SB2" unique_id=1324240379]
+position = Vector2(765.69525, 700.8081)
+shape = SubResource("RectangleShape2D_5e1nt")
+debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)

@@ -30,6 +30,7 @@ window/stretch/aspect="expand"
 
 movable_objects=""
 items_slot=""
+inventory_objects=""
 
 [input]
 

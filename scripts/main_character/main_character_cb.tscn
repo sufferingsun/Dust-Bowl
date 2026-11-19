@@ -57,6 +57,9 @@ color = Color(0.5211406, 0.5211406, 0.5211405, 1)
 shadow_enabled = true
 texture = ExtResource("3_qmqhl")
 
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=1539186745]
+target_position = Vector2(105.00221, -0.73245)
+
 [node name="Ui" type="CanvasLayer" parent="." unique_id=1651212473]
 
 [node name="Character_parameters_N2D" type="Node2D" parent="Ui" unique_id=650792184]

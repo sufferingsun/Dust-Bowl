@@ -5,7 +5,7 @@ extends CharacterBody2D
 @export var tired_speed = 200 
 @export var attenuation = 40
 @export var inertia = 60
-
+@onready var raycast_2d: RayCast2D = $RayCast2D
 var speed: float = base_speed
 
 func _ready() -> void:
@@ -24,6 +24,8 @@ func _on_player_rested() -> void:
 	speed = base_speed
 
 func _physics_process(_delta):
+	if raycast_2d.get_collider() != null && raycast_2d.get_collider().is_in_group("inventory_objects"):
+		print("dhsgu")
 	get_input()
 	move_and_slide()
 	

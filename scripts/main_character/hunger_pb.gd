@@ -24,8 +24,6 @@ func _process(delta: float) -> void:
 func _get_current_status() -> void:
 	if Events.current_hunger != null:
 		value = Events.current_hunger
-	print(value)
-	print("get")
 
 func _on_bar_filled():
 	pass
