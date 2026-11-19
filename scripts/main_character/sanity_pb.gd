@@ -8,7 +8,10 @@ func _ready() -> void:
 	_get_current_status()
 
 func _process(delta: float) -> void:
-	Events.current_sanity = value
+	if !Events.current_sanity:
+		Events.current_sanity = value
+	else:
+		value = Events.current_sanity
 
 func _get_current_status() -> void:
 	if Events.current_sanity != null:

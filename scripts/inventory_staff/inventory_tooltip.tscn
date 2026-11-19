@@ -4,12 +4,16 @@
 
 [node name="InventoryTooltip" type="ColorRect" unique_id=2079097853]
 custom_minimum_size = Vector2(300, 100)
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -100.0
 offset_right = 300.0
-offset_bottom = 100.0
+grow_vertical = 0
 size_flags_horizontal = 0
 size_flags_vertical = 0
 mouse_filter = 2
-color = Color(0.29411766, 0.29411766, 0.29411766, 0.47058824)
+color = Color(0.28840792, 0.29245925, 0.30358535, 0.47058824)
 script = ExtResource("1_s4puw")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=2054986509]
@@ -17,6 +21,8 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 2.0
+offset_right = 2.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2

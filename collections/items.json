@@ -5,13 +5,23 @@
 	"icon": "item_thing.png",
 	"stackable": true,
 	"quantity": 1,
+	"hp": -100,
+	"hunger": -500,
+	"thirst": 500,
+	"tiredness": 0,
+	"sanity": -100
   },
   "sleeping pill": {
 	"name": "Снотворное",
-	"description": "Использовать, когда голова окончательное откажется ложиться спать",
+	"description": "Использовать, когда голова окончательно откажется ложиться спать",
 	"icon": "item_thing.png",
 	"stackable": true,
 	"quantity": 1,
+	"hp": -500,
+	"hunger": -30,
+	"thirst": 20,
+	"tiredness": 0,
+	"sanity": -500
   },
   "water": {
 	"name": "Вода",
@@ -19,5 +29,10 @@
 	"icon": "item_thing.png",
 	"stackable": true,
 	"quantity": 1,
+	"hp": -500,
+	"hunger": -30,
+	"thirst": 20,
+	"tiredness": 0,
+	"sanity": -500
   }
 }

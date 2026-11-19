@@ -44,3 +44,12 @@ func set_item_quantity(index, amount):
 		remove_item(index)
 	else:
 		items_changed.emit([index])
+
+func delete_item(index):
+	Events.current_hp += items[index].hp
+	Events.current_hunger += items[index].hunger
+	Events.current_thirst += items[index].thirst
+	Events.current_tiredness += items[index].tiredness
+	Events.current_sanity += items[index].sanity
+	items[index] = {}
+	items_changed.emit([index])

@@ -14,7 +14,8 @@ func _ready():
 func _unhandled_input(event):
 	if event.is_action_pressed("Inventory"):
 	# Не даем закрыть инвентарь пока взят предмет
-		if visible && drag_preview.dragged_item: return
+		if visible && drag_preview.dragged_item:
+			return
 		visible = !visible
 		hide_tooltip()
 
@@ -33,7 +34,11 @@ func drag_item(index):
 	
   # Взять предмет
 	if inventory_item && !dragged_item:
-		drag_preview.dragged_item = Inventory.remove_item(index)
+		#Чтобы использовать предмет надо зажать e и кликнуть
+		if Input.is_action_pressed("Interact"):
+			Inventory.delete_item(index)
+		else:
+			drag_preview.dragged_item = Inventory.remove_item(index)
   # Бросить предмет
 	if !inventory_item && dragged_item:
 		drag_preview.dragged_item = Inventory.set_item(index, dragged_item)
@@ -76,4 +81,3 @@ func show_tooltip(index):
 
 func hide_tooltip():
 	tooltip.visible = false
-	

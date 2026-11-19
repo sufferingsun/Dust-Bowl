@@ -1,26 +1,27 @@
 extends ProgressBar
 
-@export var fill_speed: float = 50
+@export var fill_speed: float = 5
 
 var _tired := false #чтобы не кричало каждый тик
 
 func _ready() -> void:
+	if !Events.current_tiredness:
+		Events.current_tiredness = value
+	else:
+		value = Events.current_tiredness
 	Events.scene_changed.connect(_get_current_status)
 	_get_current_status()
 
 func _process(delta: float) -> void:
-	Events.current_tiredness = value
+	if Events.current_tiredness < 0:
+		Events.current_tiredness = 0
 	if value < max_value:
-		value += fill_speed * delta
+		Events.current_tiredness += fill_speed * delta
+		value = Events.current_tiredness
 	else:
 		_on_bar_filled()
-	var is_tired = value >= max_value
-	if is_tired and not _tired:
-		_tired = true
-		Events.player_tired.emit()
-	elif not is_tired and _tired:
-		_tired = false
-		Events.player_rested.emit()
+		if value == max_value:
+			Events.player_tired.emit()
 
 func _on_bar_filled():
 	pass

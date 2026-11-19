@@ -14,6 +14,7 @@ script = ExtResource("1_dhq2h")
 
 [node name="Item" type="Control" parent="." unique_id=20800758]
 layout_mode = 1
+anchors_preset = 0
 
 [node name="ItemIcon" type="TextureRect" parent="Item" unique_id=361817250]
 layout_mode = 1

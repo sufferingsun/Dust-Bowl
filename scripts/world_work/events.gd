@@ -19,5 +19,5 @@ var current_sanity
 var current_tiredness
 
 func _process(delta: float) -> void:
-	#print(current_hunger)
+	print(current_sanity)
 	pass
