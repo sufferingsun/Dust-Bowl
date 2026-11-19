@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c1hm5yksd2y33"]
+
+[ext_resource type="Texture2D" uid="uid://dww4ukwov1b1d" path="res://assets/movable_objects/armchair_v2.png" id="1_i3jg2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(135, 144)
+
+[node name="Armchair_RB" type="RigidBody2D" unique_id=1820864435 groups=["movable_objects"]]
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=889898328]
+position = Vector2(1, 3)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=126441407]
+position = Vector2(2, 2)
+scale = Vector2(0.4254087, 0.42540875)
+texture = ExtResource("1_i3jg2")

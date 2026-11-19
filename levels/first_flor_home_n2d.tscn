@@ -144,6 +144,6 @@ shape = SubResource("RectangleShape2D_g4v7s")
 visible = false
 shape = SubResource("ConvexPolygonShape2D_yf5fn")
 
-[node name="ChangePlace" parent="Dust_Storm" unique_id=535425412 instance=ExtResource("18_0cpi0")]
+[node name="ChangePlace" parent="." unique_id=535425412 instance=ExtResource("18_0cpi0")]
 position = Vector2(934, 738)
 next_place = "uid://csddilyo7idq0"

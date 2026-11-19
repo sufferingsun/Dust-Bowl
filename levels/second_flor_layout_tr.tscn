@@ -175,7 +175,6 @@ texture = ExtResource("1_4n0ao")
 expand_mode = 3
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1699088942]
-visible = false
 position = Vector2(215.00003, 235)
 rotation = 3.1390445
 

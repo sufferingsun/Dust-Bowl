@@ -3,6 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://bh5q27dcdorh3" path="res://levels/second_flor_layout_tr.tscn" id="1_0gysr"]
 [ext_resource type="PackedScene" uid="uid://bsp7ql5q4tl2q" path="res://scripts/main_character/main_character_cb.tscn" id="2_eh6ix"]
 [ext_resource type="Script" uid="uid://det44otb48qua" path="res://scripts/world_work/day_night_cycle.gd" id="5_ftwbu"]
+[ext_resource type="PackedScene" uid="uid://cvoan327kw85b" path="res://scripts/interactive_objects/chair_5_rb.tscn" id="5_p4x43"]
+[ext_resource type="PackedScene" uid="uid://c1hm5yksd2y33" path="res://scripts/interactive_objects/armchair_1_rb.tscn" id="6_ftwbu"]
 [ext_resource type="PackedScene" uid="uid://cxpfph5rmcymd" path="res://scripts/world_work/change_place.tscn" id="6_sxyy3"]
 
 [node name="Second_flor_home_N2D" type="Node2D" unique_id=327210602]
@@ -20,3 +22,13 @@ script = ExtResource("5_ftwbu")
 [node name="ChangePlace" parent="." unique_id=535425412 instance=ExtResource("6_sxyy3")]
 position = Vector2(689, 467)
 next_place = "uid://cefj5u4s0horn"
+
+[node name="Chair_RB" parent="." unique_id=1465717876 instance=ExtResource("5_p4x43")]
+position = Vector2(1217, 465)
+mass = 0.5
+gravity_scale = 0.0
+linear_damp = 50.0
+angular_damp = 50.0
+
+[node name="Armchair_RB" parent="." unique_id=1820864435 instance=ExtResource("6_ftwbu")]
+position = Vector2(-65, 800)
