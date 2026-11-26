@@ -10,21 +10,21 @@ var items: Array = []
 func _ready():
 	for i in range(slots):
 		items.append({})
-	items[0] = JsonRead.get_item_by_key("rotten food")
-	items[1] = JsonRead.get_item_by_key("rotten food")
-	items[2] = JsonRead.get_item_by_key("rotten food")
-	items[3] = JsonRead.get_item_by_key("sleeping pill")
-	items[4] = JsonRead.get_item_by_key("water")
+	items[0] = Items.get_item_by_key("rotten food")
+	items[1] = Items.get_item_by_key("rotten food")
+	items[2] = Items.get_item_by_key("rotten food")
+	items[3] = Items.get_item_by_key("sleeping pill")
+	items[4] = Items.get_item_by_key("water")
 	Events.player_alive.connect(_on_player_alive)
 
 func _on_player_alive():
 	for i in range(items.size()):
 		items[i] = {}
-	items[0] = JsonRead.get_item_by_key("rotten food")
-	items[1] = JsonRead.get_item_by_key("rotten food")
-	items[2] = JsonRead.get_item_by_key("rotten food")
-	items[3] = JsonRead.get_item_by_key("sleeping pill")
-	items[4] = JsonRead.get_item_by_key("water")
+	items[0] = Items.get_item_by_key("rotten food")
+	items[1] = Items.get_item_by_key("rotten food")
+	items[2] = Items.get_item_by_key("rotten food")
+	items[3] = Items.get_item_by_key("sleeping pill")
+	items[4] = Items.get_item_by_key("water")
 
 func set_item(index, item):
 	var previos_item = items[index]
@@ -46,10 +46,10 @@ func set_item_quantity(index, amount):
 		items_changed.emit([index])
 
 func delete_item(index):
-	Events.current_hp += items[index].hp
-	Events.current_hunger += items[index].hunger
-	Events.current_thirst += items[index].thirst
-	Events.current_tiredness += items[index].tiredness
-	Events.current_sanity += items[index].sanity
+	Events.current_hp += items[index].hp * items[index].quantity
+	Events.current_hunger += items[index].hunger * items[index].quantity
+	Events.current_thirst += items[index].thirst * items[index].quantity
+	Events.current_tiredness += items[index].tiredness * items[index].quantity
+	Events.current_sanity += items[index].sanity * items[index].quantity
 	items[index] = {}
 	items_changed.emit([index])

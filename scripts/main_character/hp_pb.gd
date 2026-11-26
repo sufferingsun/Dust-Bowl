@@ -22,6 +22,7 @@ func _get_current_status() -> void:
 		value = Events.current_hp
 
 func _process(delta: float) -> void:
+	print(Events.current_hunger)
 	if !Events.current_hp:
 		Events.current_hp = value
 	else:
@@ -30,6 +31,6 @@ func _process(delta: float) -> void:
 		Events.player_died.emit()
 	
 		
-func _unhandled_input(event):
-	if event.is_action_pressed("Test_hp"):
-		Events.current_hp = 0
+#func _unhandled_input(event):
+	#if event.is_action_pressed("Test_hp"):
+		#Events.current_hp = 0

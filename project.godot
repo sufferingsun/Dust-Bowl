@@ -18,9 +18,9 @@ config/features=PackedStringArray("4.7", "Forward Plus")
 
 Scenemanager="*uid://bdq2ka7awjhig"
 DayNightCycle="*uid://det44otb48qua"
-JsonRead="*uid://oj1forowab6m"
 Inventory="*uid://3tgoe3f34pp3"
 Events="*uid://qmhciw6reyrx"
+Items="*uid://c5grnpydt7lc3"
 
 [display]
 
@@ -29,13 +29,14 @@ window/stretch/aspect="expand"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/inventory_system/plugin.cfg")
+enabled=PackedStringArray()
 
 [global_group]
 
 movable_objects=""
 items_slot=""
 inventory_objects=""
+inventory_handler=""
 
 [input]
 

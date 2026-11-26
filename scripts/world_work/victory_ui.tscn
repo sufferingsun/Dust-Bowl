@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://crspoc2qfcf5"]
+
+[node name="VictoryUI" type="Control" unique_id=1046491733]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1152.0
+offset_bottom = -648.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1051027]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.31388944, 0.24408165, 0.6220597, 0.23529412)
+
+[node name="Label" type="Label" parent="." unique_id=593819688]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 264.0
+offset_top = 208.0
+offset_right = 892.0
+offset_bottom = 263.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 40
+text = "Вы дожили до последнего дня!"
+
+[node name="Button" type="Button" parent="." unique_id=1652722554]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 296.0
+offset_right = 656.0
+offset_bottom = 368.0
+text = "Начать заново"

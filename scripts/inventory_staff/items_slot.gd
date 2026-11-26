@@ -2,6 +2,7 @@ extends ColorRect
 
 @onready var item_icon = %ItemIcon
 @onready var item_quantity = %LabelQuantity
+var parent_container = null
 
 func display_item(item):
 	if item:

@@ -28,6 +28,6 @@ func _get_current_status() -> void:
 func _on_bar_filled():
 	pass
 	
-func _unhandled_input(event):
-	if event.is_action_pressed("hunger_down"):
-		value -= 100
+#func _unhandled_input(event):
+	#if event.is_action_pressed("hunger_down"):
+		#value -= 100

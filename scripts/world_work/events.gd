@@ -18,5 +18,12 @@ var current_thirst
 var current_sanity
 var current_tiredness
 
+var looking_on_lootable_object
+var glob_grid_x: int = 1
+var glob_grid_y: int = 1
+var goods: Array = []
+
+var saved_containers: Dictionary = {}
+
 func _process(delta: float) -> void:
 	pass

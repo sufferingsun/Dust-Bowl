@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bh5q27dcdorh3"]
 
 [ext_resource type="Texture2D" uid="uid://swkq4akq8id0" path="res://assets/locations/second_flor_home.png" id="1_4n0ao"]
+[ext_resource type="Script" uid="uid://ju7rlv8r5142" path="res://levels/home/secondfloor/bedside_table_rt.gd" id="2_ykirx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_d0u6y"]
 size = Vector2(1495.9475, 32.002514)
@@ -390,6 +391,7 @@ occluder = SubResource("OccluderPolygon2D_mvpy8")
 [node name="inventory_zones" type="Node2D" parent="." unique_id=2128174682]
 
 [node name="bedside_table_RT_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=347203278 groups=["inventory_objects"]]
+script = ExtResource("2_ykirx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/bedside_table_RT_SB2" unique_id=128432657 groups=["inventory_objects"]]
 position = Vector2(1058.7118, 459.70758)

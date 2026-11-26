@@ -25,7 +25,13 @@ func _on_player_rested() -> void:
 
 func _physics_process(_delta):
 	if raycast_2d.get_collider() != null && raycast_2d.get_collider().is_in_group("inventory_objects"):
-		print("dhsgu")
+		var hit_object = raycast_2d.get_collider()
+		Events.looking_on_lootable_object = true
+		Events.glob_grid_x = hit_object.x_for_grid
+		Events.glob_grid_y = hit_object.y_for_grid
+		Events.goods = hit_object.goods
+	else:
+		Events.looking_on_lootable_object = false
 	get_input()
 	move_and_slide()
 	
