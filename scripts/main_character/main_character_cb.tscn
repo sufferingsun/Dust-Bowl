@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cuwdnuae6lc3r" path="res://assets/characters/персонаж.png" id="2_qmqhl"]
 [ext_resource type="Texture2D" uid="uid://c8b2lsf0ycq8t" path="res://assets/characters/Конуссвета.png" id="3_qmqhl"]
 [ext_resource type="PackedScene" uid="uid://gppuds0bklep" path="res://scripts/inventory_staff/inventory.tscn" id="4_5qlth"]
-[ext_resource type="PackedScene" uid="uid://dq4birv4nffep" path="res://levels/death_ui.tscn" id="5_shbty"]
+[ext_resource type="PackedScene" uid="uid://dq4birv4nffep" path="res://scripts/world_work/death_ui.tscn" id="5_shbty"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yf5fn"]
 radius = 23.021591
@@ -58,7 +58,7 @@ shadow_enabled = true
 texture = ExtResource("3_qmqhl")
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=1539186745]
-target_position = Vector2(105.00221, -0.73245)
+target_position = Vector2(75.002304, -0.80889195)
 
 [node name="Ui" type="CanvasLayer" parent="." unique_id=1651212473]
 

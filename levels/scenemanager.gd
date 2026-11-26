@@ -1,8 +1,8 @@
 extends CanvasLayer
 
 
-const HOMEFIRSTFLOOR = preload("res://levels/first_flor_home_n2d.tscn")
-const HOMESECONDFLOOR = preload("res://levels/second_flor_home_n2d.tscn")
+const HOMEFIRSTFLOOR = preload("res://levels/home/firstfloor/first_flor_home_n2d.tscn")
+const HOMESECONDFLOOR = preload("res://levels/home/secondfloor/second_flor_home_n2d.tscn")
 
 func ChangeScene(scene_path, x, y):
 	#get_tree().change_scene_to_file.call_deferred(scene_path)
