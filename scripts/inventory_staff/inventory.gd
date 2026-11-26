@@ -46,10 +46,22 @@ func set_item_quantity(index, amount):
 		items_changed.emit([index])
 
 func delete_item(index):
+	print("--- Использование предмета ---")
+	print("Индекс: ", index)
+	print("Слот до: ", items[index])
+	
+	if items[index].is_empty():
+		print("Слот ПУСТ! Выход.")
+		return
+	
+	print("Статы ДО: HP=", Events.current_hp, " Жажда=", Events.current_thirst)
+	
 	Events.current_hp += items[index].hp * items[index].quantity
 	Events.current_hunger += items[index].hunger * items[index].quantity
 	Events.current_thirst += items[index].thirst * items[index].quantity
 	Events.current_tiredness += items[index].tiredness * items[index].quantity
 	Events.current_sanity += items[index].sanity * items[index].quantity
+	
+	print("Статы ПОСЛЕ: HP=", Events.current_hp, " Жажда=", Events.current_thirst)
 	items[index] = {}
 	items_changed.emit([index])

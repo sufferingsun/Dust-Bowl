@@ -5,7 +5,7 @@ extends ProgressBar
 var _tired := false #чтобы не кричало каждый тик
 
 func _ready() -> void:
-	if !Events.current_tiredness:
+	if Events.current_tiredness == null:
 		Events.current_tiredness = value
 	else:
 		value = Events.current_tiredness

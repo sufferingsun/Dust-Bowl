@@ -8,8 +8,8 @@ var items_data: Dictionary ={
 	"icon": "item_thing.png",
 	"stackable": true,
 	"quantity": 1,
-	"hp": 0,
-	"hunger": 500,
+	"hp": -500,
+	"hunger": 0,
 	"thirst": 0,
 	"tiredness": 0,
 	"sanity": 0
@@ -21,7 +21,7 @@ var items_data: Dictionary ={
 	"stackable": true,
 	"quantity": 1,
 	"hp": 0,
-	"hunger": -500,
+	"hunger": 1000,
 	"thirst": 0,
 	"tiredness": 0,
 	"sanity": 0

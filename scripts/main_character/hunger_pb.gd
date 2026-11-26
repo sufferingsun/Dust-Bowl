@@ -3,7 +3,7 @@ extends ProgressBar
 @export var fill_speed: float = 8.0
 
 func _ready() -> void:
-	if !Events.current_hunger:
+	if Events.current_hunger == null:
 		Events.current_hunger = value
 	else:
 		value = Events.current_hunger

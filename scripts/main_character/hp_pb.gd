@@ -22,8 +22,7 @@ func _get_current_status() -> void:
 		value = Events.current_hp
 
 func _process(delta: float) -> void:
-	print(Events.current_hunger)
-	if !Events.current_hp:
+	if Events.current_hp == null:
 		Events.current_hp = value
 	else:
 		value = Events.current_hp
