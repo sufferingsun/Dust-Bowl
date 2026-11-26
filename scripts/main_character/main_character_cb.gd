@@ -36,3 +36,7 @@ func _physics_process(_delta):
 			
 func see_movable_objects():
 	pass
+
+
+func _on_change_place_body_entered(body: Node2D) -> void:
+	pass # Replace with function body.

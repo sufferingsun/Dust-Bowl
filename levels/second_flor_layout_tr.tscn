@@ -340,7 +340,6 @@ position = Vector2(-1187.9498, -694.2086)
 shape = SubResource("RectangleShape2D_pi505")
 
 [node name="shadows_for_walls" type="Node2D" parent="." unique_id=2067860297]
-visible = false
 
 [node name="LightOccluder2D" type="LightOccluder2D" parent="shadows_for_walls" unique_id=309544036]
 position = Vector2(1.9836326, 208.00015)
@@ -375,7 +374,6 @@ occluder = SubResource("OccluderPolygon2D_7tje2")
 occluder = SubResource("OccluderPolygon2D_tbjoa")
 
 [node name="shadows_for_static_obgects" type="Node2D" parent="." unique_id=1049110832]
-visible = false
 
 [node name="LightOccluder2D" type="LightOccluder2D" parent="shadows_for_static_obgects" unique_id=1319332658]
 occluder = SubResource("OccluderPolygon2D_7open")
@@ -393,56 +391,56 @@ occluder = SubResource("OccluderPolygon2D_mvpy8")
 
 [node name="bedside_table_RT_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=347203278 groups=["inventory_objects"]]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/bedside_table_RT_SB2" unique_id=128432657]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/bedside_table_RT_SB2" unique_id=128432657 groups=["inventory_objects"]]
 position = Vector2(1058.7118, 459.70758)
 shape = SubResource("RectangleShape2D_g4v7s")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="bedside_table_RB_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=302507844 groups=["inventory_objects"]]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/bedside_table_RB_SB2" unique_id=1636830399]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/bedside_table_RB_SB2" unique_id=1636830399 groups=["inventory_objects"]]
 position = Vector2(1059.1926, 745.8324)
 shape = SubResource("RectangleShape2D_yf5fn")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="bedside_table_LB_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1271701852 groups=["inventory_objects"]]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/bedside_table_LB_SB2" unique_id=1142340941]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/bedside_table_LB_SB2" unique_id=1142340941 groups=["inventory_objects"]]
 position = Vector2(649.4413, 748.04956)
 shape = SubResource("RectangleShape2D_3gngh")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="bedside_table_LT_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1130283008 groups=["inventory_objects"]]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/bedside_table_LT_SB2" unique_id=784540323]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/bedside_table_LT_SB2" unique_id=784540323 groups=["inventory_objects"]]
 position = Vector2(648.96265, 463.05206)
 shape = SubResource("RectangleShape2D_7numd")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="wardrobe_L_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1872443797 groups=["inventory_objects"]]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_L_SB2" unique_id=427823899]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_L_SB2" unique_id=427823899 groups=["inventory_objects"]]
 position = Vector2(171.48337, 246.76257)
 shape = SubResource("RectangleShape2D_p1u0y")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="wardrobe_R_SB3" type="StaticBody2D" parent="inventory_zones" unique_id=437514066 groups=["inventory_objects"]]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_R_SB3" unique_id=1085985961]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_R_SB3" unique_id=1085985961 groups=["inventory_objects"]]
 position = Vector2(1529.9808, 244.12039)
 shape = SubResource("RectangleShape2D_p1u0y")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="wardrobe_T_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1621965732 groups=["inventory_objects"]]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_T_SB2" unique_id=695274305]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_T_SB2" unique_id=695274305 groups=["inventory_objects"]]
 position = Vector2(767.2134, 478.06018)
 shape = SubResource("RectangleShape2D_5s0fj")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="wardrobe_B_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1359656808 groups=["inventory_objects"]]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_B_SB2" unique_id=139443621]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_B_SB2" unique_id=139443621 groups=["inventory_objects"]]
 position = Vector2(767.94666, 697.0599)
 shape = SubResource("RectangleShape2D_33x8s")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)

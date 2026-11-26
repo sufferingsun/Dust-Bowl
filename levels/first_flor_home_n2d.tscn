@@ -15,13 +15,16 @@
 [ext_resource type="PackedScene" uid="uid://d06p42halyuyn" path="res://scripts/interactive_objects/table_rb.tscn" id="13_7crgv"]
 [ext_resource type="PackedScene" uid="uid://c500ilfeuxyjh" path="res://scripts/interactive_objects/door_rb.tscn" id="14_ruvl5"]
 [ext_resource type="Script" uid="uid://det44otb48qua" path="res://scripts/world_work/day_night_cycle.gd" id="15_s77bt"]
-[ext_resource type="PackedScene" uid="uid://cxpfph5rmcymd" path="res://scripts/world_work/change_place.tscn" id="18_0cpi0"]
+[ext_resource type="Script" uid="uid://dxg2dxf87ri1d" path="res://levels/home1floor_to_home2floor.gd" id="17_vbm7x"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(1588, 929)
 
 [sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_yf5fn"]
 points = PackedVector2Array(705, 103, 814, 8, 1002, 8, 1113, 104)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(112, 20)
 
 [node name="First_flor_home_N2D" type="Node2D" unique_id=998737668]
 
@@ -144,6 +147,13 @@ shape = SubResource("RectangleShape2D_g4v7s")
 visible = false
 shape = SubResource("ConvexPolygonShape2D_yf5fn")
 
-[node name="ChangePlace" parent="." unique_id=535425412 instance=ExtResource("18_0cpi0")]
+[node name="ChangePlace" type="Area2D" parent="." unique_id=535425412]
 position = Vector2(934, 738)
-next_place = "uid://csddilyo7idq0"
+collision_layer = 0
+collision_mask = 16
+script = ExtResource("17_vbm7x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ChangePlace" unique_id=1606550692]
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[connection signal="body_entered" from="ChangePlace" to="ChangePlace" method="_on_body_entered"]

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bdq2ka7awjhig"]
+
+[ext_resource type="Script" uid="uid://dolwl5sn4uf0v" path="res://levels/scenemanager.gd" id="1_fwiw7"]
+
+[node name="SceneManager" type="CanvasLayer" unique_id=660366513]
+script = ExtResource("1_fwiw7")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1076356294]
+visible = false
+offset_right = 1165.0
+offset_bottom = 657.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1769702098]
+visible = false
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Загрузка..."

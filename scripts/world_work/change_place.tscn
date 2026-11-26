@@ -1,14 +1,11 @@
 [gd_scene format=3 uid="uid://cxpfph5rmcymd"]
 
-[ext_resource type="Script" uid="uid://dxg2dxf87ri1d" path="res://scripts/world_work/change_place.gd" id="1_0d5j8"]
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(112, 20)
 
 [node name="ChangePlace" type="Area2D" unique_id=535425412]
 collision_layer = 0
 collision_mask = 16
-script = ExtResource("1_0d5j8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1606550692]
 shape = SubResource("RectangleShape2D_yf5fn")
