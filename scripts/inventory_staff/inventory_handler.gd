@@ -4,12 +4,23 @@ extends Control
 @onready var drag_preview = $InventoryContainer/DragPreview
 @onready var tooltip = $InventoryContainer/InventoryTooltip
 
+var hovered_slot_index: int = -1
+
 func _ready():
 	for item_slot in get_tree().get_nodes_in_group("items_slot"):
 		var index = item_slot.get_index()
 		item_slot.connect("gui_input", _on_ItemSlot_gui_input.bind(index))
-		item_slot.connect("mouse_entered", show_tooltip.bind(index))
-		item_slot.connect("mouse_exited", hide_tooltip)
+		item_slot.connect("mouse_entered", _on_slot_mouse_entered.bind(index))
+		item_slot.connect("mouse_exited", _on_slot_mouse_exited)
+
+func _on_slot_mouse_entered(index):
+	hovered_slot_index = index
+	print(index)
+	show_tooltip(index)
+
+func _on_slot_mouse_exited():
+	hovered_slot_index = -1
+	hide_tooltip()
 
 func _unhandled_input(event):
 	if event.is_action_pressed("Inventory"):
@@ -18,6 +29,16 @@ func _unhandled_input(event):
 			return
 		visible = !visible
 		hide_tooltip()
+		return
+	if event.is_action_pressed("Interact") && visible && hovered_slot_index != -1:
+		# Предмет нельзя использовать, когда он взят курсором
+		if drag_preview.dragged_item:
+			return
+		var inventory_item = Inventory.items[hovered_slot_index]
+		if inventory_item:
+			hide_tooltip()
+			Inventory.delete_item(hovered_slot_index)
+			get_viewport().set_input_as_handled()
 
 func _on_ItemSlot_gui_input(event, index):
 	if event is InputEventMouseButton:
@@ -34,10 +55,6 @@ func drag_item(index):
 	
   # Взять предмет
 	if inventory_item && !dragged_item:
-		#Чтобы использовать предмет надо зажать e и кликнуть
-		if Input.is_action_pressed("Interact"):
-			Inventory.delete_item(index)
-		else:
 			drag_preview.dragged_item = Inventory.remove_item(index)
   # Бросить предмет
 	if !inventory_item && dragged_item:
