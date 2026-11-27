@@ -19,8 +19,8 @@ offset_right = 1447.4131
 offset_bottom = 1090.0
 
 [node name="MainCharacterCB" parent="." unique_id=882142100 instance=ExtResource("2_fanrs")]
-position = Vector2(319.00003, 755)
-rotation = -4.66906
+position = Vector2(321, 473)
+rotation = -1.5627515
 scale = Vector2(0.99999994, 0.99999994)
 
 [node name="Day_Night_Cycle" type="CanvasModulate" parent="." unique_id=1590552173]

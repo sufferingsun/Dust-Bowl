@@ -34,6 +34,7 @@ size_flags_vertical = 4
 script = ExtResource("2_sskjm")
 
 [node name="LootingContainer" type="PanelContainer" parent="." unique_id=63687339]
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -62,3 +63,5 @@ offset_left = 256.0
 offset_top = 544.0
 offset_right = 896.0
 offset_bottom = 648.0
+grow_horizontal = 1
+grow_vertical = 1

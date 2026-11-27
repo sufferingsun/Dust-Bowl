@@ -24,6 +24,7 @@ var glob_grid_y: int = 1
 var goods: Array = []
 
 var saved_containers: Dictionary = {}
+var initial_containers: Dictionary = {}
 
 func _process(delta: float) -> void:
 	pass

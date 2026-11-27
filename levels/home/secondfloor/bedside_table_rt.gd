@@ -1,5 +1,5 @@
 extends Node
-class_name BaseChild
+class_name BedsideTableRT
 
 @export var x_for_grid: int = 1
 @export var y_for_grid: int = 1
@@ -12,5 +12,5 @@ func _ready():
 		goods = Events.saved_containers[my_id]
 	else:
 		goods.clear()
-		goods.append(Items.get_item_by_key("rotten food"))
+		goods.append(Items.get_item_by_key("sleeping pill"))
 		Events.saved_containers[my_id] = goods

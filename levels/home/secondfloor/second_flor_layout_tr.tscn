@@ -2,6 +2,13 @@
 
 [ext_resource type="Texture2D" uid="uid://swkq4akq8id0" path="res://assets/locations/second_flor_home.png" id="1_4n0ao"]
 [ext_resource type="Script" uid="uid://ju7rlv8r5142" path="res://levels/home/secondfloor/bedside_table_rt.gd" id="2_ykirx"]
+[ext_resource type="Script" uid="uid://duj7dgwb28d1a" path="res://levels/home/secondfloor/bedside_table_rb.gd" id="3_i566y"]
+[ext_resource type="Script" uid="uid://dtip4iym415q8" path="res://levels/home/secondfloor/bedside_table_lb.gd" id="4_60iej"]
+[ext_resource type="Script" uid="uid://bubat4i4nrryg" path="res://levels/home/secondfloor/bedside_table_lt.gd" id="5_70j42"]
+[ext_resource type="Script" uid="uid://cd54bjw5sjsdv" path="res://levels/home/secondfloor/wardrobe_l.gd" id="6_cm3ut"]
+[ext_resource type="Script" uid="uid://5j5upt2b5m1g" path="res://levels/home/secondfloor/wardrobe_r.gd" id="7_ndkto"]
+[ext_resource type="Script" uid="uid://cmdxq2ac248ni" path="res://levels/home/secondfloor/wardrobe_t_sb.gd" id="8_ds52j"]
+[ext_resource type="Script" uid="uid://cv6xqw6xv84kl" path="res://levels/home/secondfloor/wardrobe_b.gd" id="9_ds52j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_d0u6y"]
 size = Vector2(1495.9475, 32.002514)
@@ -399,6 +406,7 @@ shape = SubResource("RectangleShape2D_g4v7s")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="bedside_table_RB_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=302507844 groups=["inventory_objects"]]
+script = ExtResource("3_i566y")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/bedside_table_RB_SB2" unique_id=1636830399 groups=["inventory_objects"]]
 position = Vector2(1059.1926, 745.8324)
@@ -406,6 +414,7 @@ shape = SubResource("RectangleShape2D_yf5fn")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="bedside_table_LB_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1271701852 groups=["inventory_objects"]]
+script = ExtResource("4_60iej")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/bedside_table_LB_SB2" unique_id=1142340941 groups=["inventory_objects"]]
 position = Vector2(649.4413, 748.04956)
@@ -413,6 +422,7 @@ shape = SubResource("RectangleShape2D_3gngh")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="bedside_table_LT_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1130283008 groups=["inventory_objects"]]
+script = ExtResource("5_70j42")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/bedside_table_LT_SB2" unique_id=784540323 groups=["inventory_objects"]]
 position = Vector2(648.96265, 463.05206)
@@ -420,27 +430,32 @@ shape = SubResource("RectangleShape2D_7numd")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="wardrobe_L_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1872443797 groups=["inventory_objects"]]
+script = ExtResource("6_cm3ut")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_L_SB2" unique_id=427823899 groups=["inventory_objects"]]
 position = Vector2(171.48337, 246.76257)
 shape = SubResource("RectangleShape2D_p1u0y")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
-[node name="wardrobe_R_SB3" type="StaticBody2D" parent="inventory_zones" unique_id=437514066 groups=["inventory_objects"]]
+[node name="wardrobe_R_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=437514066 groups=["inventory_objects"]]
+script = ExtResource("7_ndkto")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_R_SB3" unique_id=1085985961 groups=["inventory_objects"]]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_R_SB2" unique_id=1085985961 groups=["inventory_objects"]]
 position = Vector2(1529.9808, 244.12039)
 shape = SubResource("RectangleShape2D_p1u0y")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="wardrobe_T_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1621965732 groups=["inventory_objects"]]
+script = ExtResource("8_ds52j")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_T_SB2" unique_id=695274305 groups=["inventory_objects"]]
 position = Vector2(767.2134, 478.06018)
+rotation = 0.0011125242
 shape = SubResource("RectangleShape2D_5s0fj")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
 [node name="wardrobe_B_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1359656808 groups=["inventory_objects"]]
+script = ExtResource("9_ds52j")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="inventory_zones/wardrobe_B_SB2" unique_id=139443621 groups=["inventory_objects"]]
 position = Vector2(767.94666, 697.0599)

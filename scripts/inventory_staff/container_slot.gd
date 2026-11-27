@@ -25,7 +25,6 @@ func display_item_slot(cols: int, rows: int, items_source: Array):
 		item_slot.add_to_group("items_slot")
 		
 		var handler = get_tree().get_first_node_in_group("inventory_handler")
-		print("Ищу обработчик... Нашел: ", handler)
 		if handler:
 			item_slot.connect("gui_input", handler._on_ItemSlot_gui_input.bind(index, item_slot))
 			item_slot.connect("mouse_entered", handler._on_slot_mouse_entered.bind(index, item_slot))
