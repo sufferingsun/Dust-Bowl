@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://crspoc2qfcf5"]
 
+[ext_resource type="Script" uid="uid://ok662u137v66" path="res://scripts/world_work/victory_ui.gd" id="1_f55gw"]
+
 [node name="VictoryUI" type="Control" unique_id=1046491733]
 layout_mode = 3
 anchors_preset = 15
@@ -9,6 +11,7 @@ offset_right = -1152.0
 offset_bottom = -648.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_f55gw")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1051027]
 layout_mode = 0
@@ -27,12 +30,23 @@ offset_right = 892.0
 offset_bottom = 263.0
 grow_horizontal = 2
 theme_override_font_sizes/font_size = 40
-text = "Вы дожили до последнего дня!"
+text = "Вы прожили целый день"
+horizontal_alignment = 1
 
 [node name="Button" type="Button" parent="." unique_id=1652722554]
-layout_mode = 0
-offset_left = 488.0
-offset_top = 296.0
-offset_right = 656.0
+process_mode = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 484.0
+offset_top = 304.0
+offset_right = 668.0
 offset_bottom = 368.0
+grow_horizontal = 2
+grow_vertical = 2
 text = "Начать заново"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

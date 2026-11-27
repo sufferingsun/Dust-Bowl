@@ -19,7 +19,6 @@ func _ready():
 			item_slot.connect("mouse_entered", _on_slot_mouse_entered.bind(index, item_slot))
 			item_slot.connect("mouse_exited", _on_slot_mouse_exited)
 
-	print("Инвентарь загружен! Ссылка на узел: ", self)
 	add_to_group("inventory_handler")
 
 func _on_slot_mouse_entered(index, slot_node):

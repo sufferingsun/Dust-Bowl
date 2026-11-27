@@ -8,6 +8,7 @@ signal player_thirsty
 signal player_tired
 signal player_rested
 signal scene_changed
+signal player_won
 
 
 #Короче. Реализация проста. Здесь записывается текущее значение шкал, а сигнал scene_changer кричит, что сцена сменилась

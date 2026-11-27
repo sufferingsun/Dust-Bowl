@@ -54,4 +54,12 @@ grow_horizontal = 2
 grow_vertical = 2
 text = "Начать заново"
 
+[node name="Label2" type="Label" parent="." unique_id=1891895687]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 376.0
+offset_right = 1012.0
+offset_bottom = 399.0
+text = "Рестарт после смерти пока нормально не работает. Запустите игру заново, если не хотите хардкор версию"
+
 [connection signal="pressed" from="Restart_button" to="." method="_on_restart_button_pressed"]
