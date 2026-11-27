@@ -99,7 +99,7 @@ func split_item(index, slot_node):
 	var inventory_item = items_array[index]
 	var dragged_item = drag_preview.dragged_item
 	
-	if is_instance_valid(inventory_item):
+	if inventory_item.has('quantity'):
 		if inventory_item.quantity <= 1:
 			return
   
