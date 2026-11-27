@@ -4,7 +4,7 @@ extends CanvasModulate
 @export var hours_per_daytime: int = 12
 @export var hours_per_nighttime: int = 12
 
-@export var seconds_per_hour: float = 1.0
+@export var seconds_per_hour: float = 10.0
 @export var starting_hour: int = 6
 
 @export var day_color: Color = Color(1, 1, 1)
@@ -33,7 +33,7 @@ func _process(delta: float) -> void:
 	
 	total_hours += delta / seconds_per_hour
 	total_days = total_hours / total_day_length
-	if total_days == 1:
+	if total_days == 2:
 		Events.player_won.emit()
 	
 	var blend_factor: float = 0.0

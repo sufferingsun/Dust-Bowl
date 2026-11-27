@@ -14,5 +14,7 @@ func _ready():
 		goods.clear()
 		goods.append(Items.get_item_by_key("water"))
 		goods.append(Items.get_item_by_key("water"))
+		goods.append(Items.get_item_by_key("water"))
+		goods.append(Items.get_item_by_key("dirty water"))
 		goods.append(Items.get_item_by_key("dirty water"))
 		Events.saved_containers[my_id] = goods

@@ -2,6 +2,18 @@ extends Node
 class_name ItemsDB
 
 var items_data: Dictionary ={
+  "empty": {
+	"name": "Гниль",
+	"description": "Когда-то оно было съедобным. По крайней мере вам так кажется",
+	"icon": "root.png",
+	"stackable": true,
+	"quantity": 1,
+	"hp": -100,
+	"hunger": -40,
+	"thirst": 100,
+	"tiredness": 0,
+	"sanity": -50
+  },
   "rotten food": {
 	"name": "Гниль",
 	"description": "Когда-то оно было съедобным. По крайней мере вам так кажется",

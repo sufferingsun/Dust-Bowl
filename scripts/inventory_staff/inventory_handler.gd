@@ -40,6 +40,7 @@ func _unhandled_input(event):
 	# Не даем закрыть инвентарь пока взят предмет
 		if visible && drag_preview.dragged_item:
 			return
+	
 		visible = !visible
 		hide_tooltip()
 		return
@@ -98,8 +99,9 @@ func split_item(index, slot_node):
 	var inventory_item = items_array[index]
 	var dragged_item = drag_preview.dragged_item
 	
-	if inventory_item.quantity <= 1:
-		return
+	if is_instance_valid(inventory_item):
+		if inventory_item.quantity <= 1:
+			return
   
   # Проверяем если предмет стакабл
 	if !inventory_item || !inventory_item.stackable: return
