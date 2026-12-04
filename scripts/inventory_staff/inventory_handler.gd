@@ -38,6 +38,7 @@ func _unhandled_input(event):
 			looting.open_loot(Events.glob_grid_x, Events.glob_grid_y, Events.goods)
 		else:
 			looting_panel.visible = false
+			Events.can_move = true
 	# Не даем закрыть инвентарь пока взят предмет
 		if visible && drag_preview.dragged_item:
 			return

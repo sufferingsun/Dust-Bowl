@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://6jyf7v22locc"]
+
+[ext_resource type="Texture2D" uid="uid://crwjqasbpogxr" path="res://assets/characters/low_hp.png" id="1_10f8y"]
+[ext_resource type="Script" uid="uid://cgohyers6mhan" path="res://scripts/main_character/smal_parameyers_ui.gd" id="1_xm6ii"]
+
+[node name="SmalParameyersUI" type="Control" unique_id=485712748]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xm6ii")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1512991626]
+position = Vector2(575.60406, 324.07837)
+rotation = 1.5683259
+scale = Vector2(0.36871228, 0.46506456)
+texture = ExtResource("1_10f8y")

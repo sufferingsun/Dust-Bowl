@@ -128,7 +128,7 @@ var items_data: Dictionary ={
 	"icon": "gun.png",
 	"stackable": true,
 	"quantity": 1,
-	"hp": -1000,
+	"hp": -800,
 	"hunger": 0,
 	"thirst": 0,
 	"tiredness": 0,

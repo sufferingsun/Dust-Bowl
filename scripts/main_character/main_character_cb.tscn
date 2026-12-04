@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://gppuds0bklep" path="res://scripts/inventory_staff/inventory.tscn" id="4_5qlth"]
 [ext_resource type="PackedScene" uid="uid://dq4birv4nffep" path="res://scripts/world_work/death_ui.tscn" id="5_shbty"]
 [ext_resource type="PackedScene" uid="uid://crspoc2qfcf5" path="res://scripts/world_work/victory_ui.tscn" id="6_shbty"]
+[ext_resource type="Script" uid="uid://cgohyers6mhan" path="res://scripts/main_character/smal_parameyers_ui.gd" id="7_aovaa"]
+[ext_resource type="Texture2D" uid="uid://crwjqasbpogxr" path="res://assets/characters/low_hp.png" id="8_ilxgu"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yf5fn"]
 radius = 23.021591
@@ -59,7 +61,7 @@ shadow_enabled = true
 texture = ExtResource("3_qmqhl")
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=1539186745]
-target_position = Vector2(75.002304, -0.80889195)
+target_position = Vector2(80.99974, 0.2063932)
 
 [node name="Ui" type="CanvasLayer" parent="." unique_id=1651212473]
 
@@ -74,5 +76,22 @@ visible = false
 
 [node name="VictoryUI" parent="Ui" unique_id=1046491733 instance=ExtResource("6_shbty")]
 visible = false
+
+[node name="SmalParameyersUI" type="Control" parent="Ui" unique_id=485712748]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("7_aovaa")
+
+[node name="Sprite2D" type="Sprite2D" parent="Ui/SmalParameyersUI" unique_id=1512991626]
+oversampling_with_scale = 1
+position = Vector2(576.4805, 322.0086)
+rotation = 1.5683259
+scale = Vector2(0.3777393, 0.47168484)
+texture = ExtResource("8_ilxgu")
 
 [editable path="Ui/Inventory"]

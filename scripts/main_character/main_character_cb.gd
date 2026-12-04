@@ -18,6 +18,8 @@ func get_input():
 	if Events.can_move == true:
 		velocity = velocity.move_toward(input_direction * speed, attenuation)
 		look_at(get_global_mouse_position())
+	else:
+		velocity = velocity.move_toward(input_direction * 0, attenuation)
 	
 func _on_player_tired() -> void:
 	speed = tired_speed
