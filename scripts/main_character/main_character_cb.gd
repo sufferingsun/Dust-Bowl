@@ -42,7 +42,7 @@ func _physics_process(_delta):
 	
 	for i in get_slide_collision_count():
 		var collision = get_slide_collision(i)
-		if collision.get_collider().is_in_group("movable_objects"):
+		if collision.get_collider().is_in_group("movable_objects") && Input.is_anything_pressed() == true:
 			collision.get_collider().apply_central_impulse(-collision.get_normal() * inertia)
 	get_input()
 	move_and_slide()

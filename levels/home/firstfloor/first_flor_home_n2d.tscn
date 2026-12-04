@@ -40,12 +40,14 @@ rotation = 4.6861916
 
 [node name="Plant_pot_1_RB" parent="." unique_id=1642221887 instance=ExtResource("3_qgi3e")]
 position = Vector2(764, 152)
+lock_rotation = true
 
 [node name="Plant_pot_2_RB" parent="." unique_id=213329539 groups=["movable_objects"] instance=ExtResource("4_gyeb4")]
 position = Vector2(826, 111.999985)
 rotation = -0.2927843
 mass = 0.218
 gravity_scale = 0.0
+lock_rotation = true
 linear_damp = 50.0
 angular_damp = 50.0
 
@@ -53,6 +55,7 @@ angular_damp = 50.0
 position = Vector2(1035, 143)
 mass = 0.367
 gravity_scale = 0.0
+lock_rotation = true
 linear_damp = 50.0
 angular_damp = 50.0
 
@@ -60,6 +63,7 @@ angular_damp = 50.0
 position = Vector2(905, 69)
 mass = 0.293
 gravity_scale = 0.0
+lock_rotation = true
 linear_damp = 50.0
 angular_damp = 50.0
 
@@ -67,6 +71,7 @@ angular_damp = 50.0
 position = Vector2(981, 111)
 mass = 0.218
 gravity_scale = 0.0
+lock_rotation = true
 linear_damp = 50.0
 angular_damp = 50.0
 
@@ -74,6 +79,7 @@ angular_damp = 50.0
 position = Vector2(925, 146)
 mass = 0.218
 gravity_scale = 0.0
+lock_rotation = true
 linear_damp = 50.0
 angular_damp = 50.0
 
@@ -82,13 +88,15 @@ position = Vector2(565, 768)
 rotation = 0.16046518
 mass = 2.829
 gravity_scale = 0.0
+lock_rotation = true
 linear_damp = 50.0
 angular_damp = 50.0
 
 [node name="Armchair_2_RB" parent="." unique_id=1809417033 groups=["movable_objects"] instance=ExtResource("9_sd0i7")]
 position = Vector2(571, 400)
-rotation = -3.1415925
+rotation = -3.1094
 gravity_scale = 0.0
+lock_rotation = true
 linear_damp = 50.0
 angular_damp = 50.0
 
@@ -96,33 +104,40 @@ angular_damp = 50.0
 position = Vector2(367.00003, 601)
 rotation = 1.5624064
 mass = 3.282
+lock_rotation = true
 
 [node name="Stand_RB" parent="." unique_id=441788122 instance=ExtResource("11_sorvt")]
 position = Vector2(411, 410)
+lock_rotation = true
 
 [node name="Chair_1_RB" parent="." unique_id=543882716 instance=ExtResource("12_4mcn4")]
 position = Vector2(1575, 948)
 rotation = -0.5725844
 mass = 0.5
+lock_rotation = true
 
 [node name="Chair_2_RB" parent="." unique_id=1485824367 instance=ExtResource("12_4mcn4")]
 position = Vector2(1464, 946)
 mass = 0.5
+lock_rotation = true
 
 [node name="Chair_3_RB" parent="." unique_id=734423347 instance=ExtResource("12_4mcn4")]
 position = Vector2(1572.0001, 682.00006)
 rotation = -2.990528
 mass = 0.5
+lock_rotation = true
 
 [node name="Chair_4_RB" parent="." unique_id=686441098 instance=ExtResource("12_4mcn4")]
 position = Vector2(1447.9999, 688.9999)
 rotation = 2.7002406
 mass = 0.5
+lock_rotation = true
 
 [node name="Table_RB" parent="." unique_id=1299495768 instance=ExtResource("13_1qsh3")]
 position = Vector2(1499, 814)
 mass = 4.758
 gravity_scale = 0.0
+lock_rotation = true
 linear_damp = 50.0
 angular_damp = 50.0
 

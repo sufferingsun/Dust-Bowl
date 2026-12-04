@@ -36,13 +36,16 @@ script = ExtResource("4_ptd02")
 shape = SubResource("RectangleShape2D_yf5fn")
 
 [node name="Chair_RB" parent="." unique_id=1465717876 instance=ExtResource("5_cuun0")]
-position = Vector2(1217, 465)
-mass = 0.5
+position = Vector2(1224, 407)
+rotation = 0.9827385
+mass = 0.186
 gravity_scale = 0.0
+lock_rotation = true
 linear_damp = 50.0
 angular_damp = 50.0
 
 [node name="Armchair_RB" parent="." unique_id=1820864435 instance=ExtResource("6_7cwqw")]
 position = Vector2(-65, 800)
+lock_rotation = true
 
 [connection signal="body_entered" from="ChangePlace" to="ChangePlace" method="_on_body_entered"]
