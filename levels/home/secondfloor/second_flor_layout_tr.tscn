@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://swkq4akq8id0" path="res://assets/locations/second_flor_home.png" id="1_4n0ao"]
 [ext_resource type="Script" uid="uid://ju7rlv8r5142" path="res://levels/home/secondfloor/bedside_table_rt.gd" id="2_ykirx"]
+[ext_resource type="Texture2D" uid="uid://c1nopnhdn8vnu" path="res://assets/chests/lineup.png" id="3_7tosl"]
 [ext_resource type="Script" uid="uid://duj7dgwb28d1a" path="res://levels/home/secondfloor/bedside_table_rb.gd" id="3_i566y"]
 [ext_resource type="Script" uid="uid://dtip4iym415q8" path="res://levels/home/secondfloor/bedside_table_lb.gd" id="4_60iej"]
 [ext_resource type="Script" uid="uid://bubat4i4nrryg" path="res://levels/home/secondfloor/bedside_table_lt.gd" id="5_70j42"]
@@ -405,6 +406,12 @@ position = Vector2(1058.7118, 459.70758)
 shape = SubResource("RectangleShape2D_g4v7s")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/bedside_table_RT_SB2" unique_id=754854392]
+visible = false
+position = Vector2(1062.9889, 459.094)
+scale = Vector2(0.43691677, 0.40664533)
+texture = ExtResource("3_7tosl")
+
 [node name="bedside_table_RB_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=302507844 groups=["inventory_objects"]]
 script = ExtResource("3_i566y")
 
@@ -412,6 +419,12 @@ script = ExtResource("3_i566y")
 position = Vector2(1059.1926, 745.8324)
 shape = SubResource("RectangleShape2D_yf5fn")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/bedside_table_RB_SB2" unique_id=1997895998]
+visible = false
+position = Vector2(1063.266, 754.2776)
+scale = Vector2(0.39410406, 0.3953475)
+texture = ExtResource("3_7tosl")
 
 [node name="bedside_table_LB_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1271701852 groups=["inventory_objects"]]
 script = ExtResource("4_60iej")
@@ -421,6 +434,12 @@ position = Vector2(649.4413, 748.04956)
 shape = SubResource("RectangleShape2D_3gngh")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/bedside_table_LB_SB2" unique_id=1722902297]
+visible = false
+position = Vector2(647.58734, 755.18005)
+scale = Vector2(0.40918416, 0.38554206)
+texture = ExtResource("3_7tosl")
+
 [node name="bedside_table_LT_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1130283008 groups=["inventory_objects"]]
 script = ExtResource("5_70j42")
 
@@ -428,6 +447,12 @@ script = ExtResource("5_70j42")
 position = Vector2(648.96265, 463.05206)
 shape = SubResource("RectangleShape2D_7numd")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/bedside_table_LT_SB2" unique_id=608629973]
+visible = false
+position = Vector2(647.23444, 459.8923)
+scale = Vector2(0.40991423, 0.4029918)
+texture = ExtResource("3_7tosl")
 
 [node name="wardrobe_L_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1872443797 groups=["inventory_objects"]]
 script = ExtResource("6_cm3ut")
@@ -437,6 +462,12 @@ position = Vector2(171.48337, 246.76257)
 shape = SubResource("RectangleShape2D_p1u0y")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/wardrobe_L_SB2" unique_id=432715264]
+visible = false
+position = Vector2(177.37102, 246.58939)
+scale = Vector2(0.48078275, 0.7970431)
+texture = ExtResource("3_7tosl")
+
 [node name="wardrobe_R_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=437514066 groups=["inventory_objects"]]
 script = ExtResource("7_ndkto")
 
@@ -444,6 +475,12 @@ script = ExtResource("7_ndkto")
 position = Vector2(1529.9808, 244.12039)
 shape = SubResource("RectangleShape2D_p1u0y")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/wardrobe_R_SB2" unique_id=1958841491]
+visible = false
+position = Vector2(1532.2408, 246.11948)
+scale = Vector2(0.41953847, 0.80635023)
+texture = ExtResource("3_7tosl")
 
 [node name="wardrobe_T_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1621965732 groups=["inventory_objects"]]
 script = ExtResource("8_ds52j")
@@ -454,6 +491,12 @@ rotation = 0.0011125242
 shape = SubResource("RectangleShape2D_5s0fj")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/wardrobe_T_SB2" unique_id=599905365]
+visible = false
+position = Vector2(769.3152, 471.1826)
+scale = Vector2(0.60501605, 0.40124983)
+texture = ExtResource("3_7tosl")
+
 [node name="wardrobe_B_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1359656808 groups=["inventory_objects"]]
 script = ExtResource("9_ds52j")
 
@@ -461,3 +504,9 @@ script = ExtResource("9_ds52j")
 position = Vector2(767.94666, 697.0599)
 shape = SubResource("RectangleShape2D_33x8s")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/wardrobe_B_SB2" unique_id=1402734723]
+visible = false
+position = Vector2(769.8233, 712.5119)
+scale = Vector2(0.61114734, 0.41704795)
+texture = ExtResource("3_7tosl")

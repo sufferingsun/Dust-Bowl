@@ -26,12 +26,16 @@ func _on_player_rested() -> void:
 func _physics_process(_delta):
 	if raycast_2d.get_collider() != null && raycast_2d.get_collider().is_in_group("inventory_objects"):
 		var hit_object = raycast_2d.get_collider()
+		Events.last_seen_lootable_object = hit_object.get_node("Sprite2D")
+		Events.last_seen_lootable_object.show()
 		Events.looking_on_lootable_object = true
 		Events.glob_grid_x = hit_object.x_for_grid
 		Events.glob_grid_y = hit_object.y_for_grid
 		Events.goods = hit_object.goods
 	else:
 		Events.looking_on_lootable_object = false
+		if Events.last_seen_lootable_object != null:
+			Events.last_seen_lootable_object.hide()
 	get_input()
 	move_and_slide()
 	

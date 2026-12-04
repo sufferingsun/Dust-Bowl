@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dx8hu23gg4b47" path="res://assets/locations/first_flor_home.png" id="1_qg3wm"]
 [ext_resource type="Script" uid="uid://g8g0wwd518b3" path="res://levels/home/firstfloor/plant_box.gd" id="2_6ulrj"]
+[ext_resource type="Texture2D" uid="uid://c1nopnhdn8vnu" path="res://assets/chests/lineup.png" id="3_7mgl7"]
 [ext_resource type="Script" uid="uid://bi5oyii1n5xob" path="res://levels/home/firstfloor/fridge.gd" id="3_vsidu"]
 [ext_resource type="Script" uid="uid://da6xtu3gqwen7" path="res://levels/home/firstfloor/kitchen_cupboard.gd" id="4_cm1cd"]
 [ext_resource type="Script" uid="uid://b5qx67ysgqilo" path="res://levels/home/firstfloor/wardrobe.gd" id="5_jjhkg"]
@@ -495,6 +496,12 @@ position = Vector2(-7.0004883, 5.750366)
 shape = SubResource("RectangleShape2D_fcnqv")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/plant_box_SB2" unique_id=1331292729]
+visible = false
+position = Vector2(-10.794544, 3.2757142)
+scale = Vector2(0.61242366, 0.7382153)
+texture = ExtResource("3_7mgl7")
+
 [node name="fridge_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1146054175 groups=["inventory_objects"]]
 script = ExtResource("3_vsidu")
 
@@ -502,6 +509,12 @@ script = ExtResource("3_vsidu")
 position = Vector2(1171.4681, 397.84604)
 shape = SubResource("RectangleShape2D_5t7ve")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/fridge_SB2" unique_id=1302207622]
+visible = false
+position = Vector2(1174.0026, 395.3032)
+scale = Vector2(0.69347197, 0.4885857)
+texture = ExtResource("3_7mgl7")
 
 [node name="kitchen_cupboard_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1398717412 groups=["inventory_objects"]]
 script = ExtResource("4_cm1cd")
@@ -511,6 +524,12 @@ position = Vector2(1496.7194, 396.11432)
 shape = SubResource("RectangleShape2D_tj0o4")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/kitchen_cupboard_SB2" unique_id=1314061481]
+visible = false
+position = Vector2(1498.647, 396.24573)
+scale = Vector2(1.458521, 0.4758962)
+texture = ExtResource("3_7mgl7")
+
 [node name="wardrobe_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1597145401 groups=["inventory_objects"]]
 script = ExtResource("5_jjhkg")
 
@@ -518,6 +537,12 @@ script = ExtResource("5_jjhkg")
 position = Vector2(1113.9617, 492.83478)
 shape = SubResource("RectangleShape2D_cstru")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/wardrobe_SB2" unique_id=195121312]
+visible = false
+position = Vector2(1114.147, 497.76904)
+scale = Vector2(1.033716, 0.4209725)
+texture = ExtResource("3_7mgl7")
 
 [node name="cabinet_hallway_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1809243329 groups=["inventory_objects"]]
 script = ExtResource("6_nvb4w")
@@ -527,6 +552,12 @@ position = Vector2(777.9374, 772.0599)
 shape = SubResource("RectangleShape2D_lafps")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/cabinet_hallway_SB2" unique_id=589199840]
+visible = false
+position = Vector2(771.4504, 774.794)
+scale = Vector2(0.5329981, 0.22485924)
+texture = ExtResource("3_7mgl7")
+
 [node name="cabinet_dinning_room_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=378176883 groups=["inventory_objects"]]
 script = ExtResource("7_i5oki")
 
@@ -535,6 +566,12 @@ position = Vector2(1050.4435, 778.5829)
 shape = SubResource("RectangleShape2D_f8a8y")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
 
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/cabinet_dinning_room_SB2" unique_id=1379452370]
+visible = false
+position = Vector2(1054.6847, 782.8293)
+scale = Vector2(0.3231201, 1.1235988)
+texture = ExtResource("3_7mgl7")
+
 [node name="for_firewood_SB2" type="StaticBody2D" parent="inventory_zones" unique_id=1214159790 groups=["inventory_objects"]]
 script = ExtResource("8_i8xpy")
 
@@ -542,3 +579,9 @@ script = ExtResource("8_i8xpy")
 position = Vector2(765.69525, 700.8081)
 shape = SubResource("RectangleShape2D_5e1nt")
 debug_color = Color(0.5764706, 0.39215687, 0.15294118, 0.41960785)
+
+[node name="Sprite2D" type="Sprite2D" parent="inventory_zones/for_firewood_SB2" unique_id=329615619]
+visible = false
+position = Vector2(763.5094, 701.8894)
+scale = Vector2(0.773172, 0.3412411)
+texture = ExtResource("3_7mgl7")

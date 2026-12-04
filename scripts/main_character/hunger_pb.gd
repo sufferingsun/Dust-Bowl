@@ -3,14 +3,14 @@ extends ProgressBar
 @export var fill_speed: float = 8.0
 
 func _ready() -> void:
-	if Events.current_hunger == null:
-		Events.current_hunger = value
-	else:
-		value = Events.current_hunger
 	Events.scene_changed.connect(_get_current_status)
 	_get_current_status()
 
 func _process(delta: float) -> void:
+	if Events.current_hunger == null:
+		Events.current_hunger = value
+	else:
+		value = Events.current_hunger
 	if Events.current_hunger < 0:
 		Events.current_hunger = 0
 	if value < max_value:
