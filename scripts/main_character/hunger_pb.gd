@@ -1,6 +1,6 @@
 extends ProgressBar
 
-@export var fill_speed: float = 8.0
+@export var fill_speed: float = 1.6
 
 func _ready() -> void:
 	Events.scene_changed.connect(_get_current_status)

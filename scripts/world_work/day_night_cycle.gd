@@ -4,7 +4,7 @@ extends CanvasModulate
 @export var hours_per_daytime: int = 12
 @export var hours_per_nighttime: int = 12
 
-@export var seconds_per_hour: float = 10.0
+@export var seconds_per_hour: float = 50.0
 @export var starting_hour: int = 6
 
 @export var day_color: Color = Color(1, 1, 1)

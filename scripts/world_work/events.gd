@@ -19,6 +19,8 @@ var current_thirst
 var current_sanity
 var current_tiredness
 
+var can_move : bool
+
 var looking_on_lootable_object
 var last_seen_lootable_object
 var glob_grid_x: int = 1
