@@ -33,6 +33,7 @@ func _on_slot_mouse_exited():
 func _unhandled_input(event):
 	if event.is_action_pressed("Inventory"):
 		if Events.looking_on_lootable_object == true:
+			Events.can_use_ui = !Events.can_use_ui
 			Events.can_move = !Events.can_move 
 			looting_panel.visible = true
 			looting.open_loot(Events.glob_grid_x, Events.glob_grid_y, Events.goods)
@@ -42,7 +43,7 @@ func _unhandled_input(event):
 	# Не даем закрыть инвентарь пока взят предмет
 		if visible && drag_preview.dragged_item:
 			return
-	
+		
 		visible = !visible
 		hide_tooltip()
 		return

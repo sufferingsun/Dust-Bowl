@@ -1,7 +1,7 @@
 extends ProgressBar
 
 
-@export var max_sanity = self.max_value
+@export var max_sanity = 800
 
 func _ready() -> void:
 	Events.scene_changed.connect(_get_current_status)

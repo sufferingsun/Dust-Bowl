@@ -1,16 +1,49 @@
 [gd_scene format=3 uid="uid://csddilyo7idq0"]
 
 [ext_resource type="PackedScene" uid="uid://bh5q27dcdorh3" path="res://levels/home/secondfloor/second_flor_layout_tr.tscn" id="1_e1hk0"]
+[ext_resource type="Shader" uid="uid://xwc63860ih8i" path="res://shaders/fog.gdshader" id="1_nq75w"]
 [ext_resource type="PackedScene" uid="uid://bsp7ql5q4tl2q" path="res://scripts/main_character/main_character_cb.tscn" id="2_fanrs"]
 [ext_resource type="Script" uid="uid://det44otb48qua" path="res://scripts/world_work/day_night_cycle.gd" id="3_nq75w"]
 [ext_resource type="Script" uid="uid://b13pas76bwnsv" path="res://levels/home/secondfloor/home2floor_to_home1floor.gd" id="4_ptd02"]
 [ext_resource type="PackedScene" uid="uid://cvoan327kw85b" path="res://scripts/interactive_objects/chair_5_rb.tscn" id="5_cuun0"]
 [ext_resource type="PackedScene" uid="uid://c1hm5yksd2y33" path="res://scripts/interactive_objects/armchair_1_rb.tscn" id="6_7cwqw"]
 
+[sub_resource type="Gradient" id="Gradient_ptd02"]
+offsets = PackedFloat32Array(0.009433962, 0.4716981, 0.9496855)
+colors = PackedColorArray(0, 0, 0, 1, 0.7337841, 0.70424145, 0.55198294, 0.29803923, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_cuun0"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_osg0h"]
+noise = SubResource("FastNoiseLite_cuun0")
+color_ramp = SubResource("Gradient_ptd02")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7cwqw"]
+shader = ExtResource("1_nq75w")
+shader_parameter/octaves = 9
+shader_parameter/color_gradient = SubResource("NoiseTexture2D_osg0h")
+shader_parameter/speed_1 = 0.2910000138225
+shader_parameter/speed_2 = 0.62800002983
+shader_parameter/smoke_persistance = 7.754000368315
+shader_parameter/smoke_amplitude = 0.550000026125
+shader_parameter/smoke_starting_offset = 0.32400001539
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(112, 20)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fanrs"]
+size = Vector2(1950, 920)
+
 [node name="Second_flor_home_N2D" type="Node2D" unique_id=327210602]
+
+[node name="dust" type="ColorRect" parent="." unique_id=599708467]
+material = SubResource("ShaderMaterial_7cwqw")
+offset_left = -670.0
+offset_top = -155.0
+offset_right = 1874.0
+offset_bottom = 1370.0
+color = Color(1, 1, 1, 0)
 
 [node name="Second_flor_layout_TR" parent="." unique_id=729653023 instance=ExtResource("1_e1hk0")]
 offset_left = -236.0
@@ -48,4 +81,11 @@ angular_damp = 50.0
 position = Vector2(-65, 800)
 lock_rotation = true
 
+[node name="Dust_Storm" type="Area2D" parent="." unique_id=293909809]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Dust_Storm" unique_id=963165655]
+position = Vector2(684, 569)
+shape = SubResource("RectangleShape2D_fanrs")
+
 [connection signal="body_entered" from="ChangePlace" to="ChangePlace" method="_on_body_entered"]
+[connection signal="body_entered" from="Dust_Storm" to="MainCharacterCB" method="_on_dust_storm_body_entered"]

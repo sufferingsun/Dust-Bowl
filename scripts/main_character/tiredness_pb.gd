@@ -1,6 +1,6 @@
 extends ProgressBar
 
-@export var fill_speed: float = 1
+@export var fill_speed: float = 16
 
 var _tired := false #чтобы не кричало каждый тик
 

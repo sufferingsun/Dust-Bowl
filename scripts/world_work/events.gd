@@ -19,7 +19,11 @@ var current_thirst
 var current_sanity
 var current_tiredness
 
+var current_time: float = 0
+
 var can_move : bool
+var can_use_ui : bool = true
+var player_on_safe_zone : bool = true
 
 var looking_on_lootable_object
 var last_seen_lootable_object

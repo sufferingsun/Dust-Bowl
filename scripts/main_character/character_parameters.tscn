@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d4c8mdn8um1wj"]
 
 [ext_resource type="Script" uid="uid://v7mr36wvs03j" path="res://scripts/main_character/character_stats.gd" id="1_f76gf"]
+[ext_resource type="Texture2D" uid="uid://dilajf6ywugip" path="res://assets/Ui/parameters_container.png" id="2_0veor"]
 [ext_resource type="Script" uid="uid://f62duk4dww54" path="res://scripts/main_character/hp_pb.gd" id="2_4gofc"]
 [ext_resource type="Script" uid="uid://bry7heu4dlkuw" path="res://scripts/main_character/hunger_pb.gd" id="3_0veor"]
 [ext_resource type="Script" uid="uid://ch6pjkj0j8tax" path="res://scripts/main_character/thirst_pb.gd" id="4_8l6b6"]
@@ -15,6 +16,15 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_f76gf")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=520687952]
+layout_mode = 0
+offset_left = 296.0
+offset_top = 56.0
+offset_right = 856.0
+offset_bottom = 584.0
+texture = ExtResource("2_0veor")
+expand_mode = 1
 
 [node name="Hp_PB" type="ProgressBar" parent="." unique_id=1377661218]
 layout_mode = 0
@@ -88,7 +98,7 @@ offset_top = 448.0
 offset_right = 768.0
 offset_bottom = 475.0
 max_value = 1000.0
-value = 1000.0
+value = 800.0
 script = ExtResource("6_mx5vb")
 
 [node name="Sanity_L" type="Label" parent="Sanity_PB" unique_id=591555030]
@@ -100,8 +110,8 @@ text = "Рассудок"
 
 [node name="Time" type="Label" parent="." unique_id=100716189]
 layout_mode = 0
-offset_left = 48.0
-offset_top = 48.0
-offset_right = 232.0
-offset_bottom = 128.0
+offset_left = 384.0
+offset_top = 120.0
+offset_right = 568.0
+offset_bottom = 200.0
 text = "TIME"

@@ -22,6 +22,10 @@ func _get_current_status() -> void:
 		value = Events.current_hp
 
 func _process(delta: float) -> void:
+	#if Events.current_time >= 18 && Events.current_time <= 24:
+	if Events.player_on_safe_zone == false:
+		Events.current_hp -= down_speed  / 5
+		self.value = Events.current_hp
 	if Events.current_hp == null:
 		Events.current_hp = value
 	else:

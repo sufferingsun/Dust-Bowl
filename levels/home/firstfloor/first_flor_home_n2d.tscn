@@ -16,17 +16,47 @@
 [ext_resource type="PackedScene" uid="uid://c500ilfeuxyjh" path="res://scripts/interactive_objects/door_rb.tscn" id="14_fh4dj"]
 [ext_resource type="Script" uid="uid://det44otb48qua" path="res://scripts/world_work/day_night_cycle.gd" id="15_36fry"]
 [ext_resource type="Script" uid="uid://dxg2dxf87ri1d" path="res://levels/home/firstfloor/home1floor_to_home2floor.gd" id="16_osg0h"]
+[ext_resource type="Shader" uid="uid://xwc63860ih8i" path="res://shaders/fog.gdshader" id="17_osg0h"]
+
+[sub_resource type="Gradient" id="Gradient_osg0h"]
+offsets = PackedFloat32Array(0.009433962, 0.4716981, 0.9496855)
+colors = PackedColorArray(0, 0, 0, 1, 0.7337841, 0.70424145, 0.55198294, 0.29803923, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_qgi3e"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_osg0h"]
+noise = SubResource("FastNoiseLite_qgi3e")
+color_ramp = SubResource("Gradient_osg0h")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gyeb4"]
+shader = ExtResource("17_osg0h")
+shader_parameter/octaves = 9
+shader_parameter/color_gradient = SubResource("NoiseTexture2D_osg0h")
+shader_parameter/speed_1 = 0.20400000969
+shader_parameter/speed_2 = 0.30000001425
+shader_parameter/smoke_persistance = 3.82000018145
+shader_parameter/smoke_amplitude = 0.550000026125
+shader_parameter/smoke_starting_offset = 0.32400001539
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
-size = Vector2(1588, 929)
+size = Vector2(1580, 920)
 
 [sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_yf5fn"]
-points = PackedVector2Array(705, 103, 814, 8, 1002, 8, 1113, 104)
+points = PackedVector2Array(708, 110, 821, 13, 1002, 15, 1111, 109)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(112, 20)
 
 [node name="First_flor_home_N2D" type="Node2D" unique_id=998737668]
+
+[node name="dust" type="ColorRect" parent="." unique_id=1639356755]
+material = SubResource("ShaderMaterial_gyeb4")
+offset_left = -3924.0
+offset_top = -2130.0
+offset_right = 6162.0
+offset_bottom = 3458.0
+color = Color(1, 1, 1, 0)
 
 [node name="first_flor_layout_TR" parent="." unique_id=1602476774 instance=ExtResource("1_6i76a")]
 offset_left = 14.0
@@ -154,12 +184,10 @@ script = ExtResource("15_36fry")
 [node name="Dust_Storm" type="Area2D" parent="." unique_id=1221677039]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Dust_Storm" unique_id=1085612001]
-visible = false
-position = Vector2(865, 568.5)
+position = Vector2(869, 569)
 shape = SubResource("RectangleShape2D_g4v7s")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Dust_Storm" unique_id=1697331486]
-visible = false
 shape = SubResource("ConvexPolygonShape2D_yf5fn")
 
 [node name="ChangePlace" type="Area2D" parent="." unique_id=535425412]
@@ -171,4 +199,6 @@ script = ExtResource("16_osg0h")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ChangePlace" unique_id=1606550692]
 shape = SubResource("RectangleShape2D_yf5fn")
 
+[connection signal="body_entered" from="Dust_Storm" to="MainCharacterCB" method="_on_dust_storm_body_entered"]
+[connection signal="body_exited" from="Dust_Storm" to="MainCharacterCB" method="_on_dust_storm_body_exited"]
 [connection signal="body_entered" from="ChangePlace" to="ChangePlace" method="_on_body_entered"]

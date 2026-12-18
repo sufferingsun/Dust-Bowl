@@ -51,3 +51,11 @@ func _physics_process(_delta):
 			
 func see_movable_objects():
 	pass
+
+
+func _on_dust_storm_body_entered(body: Node2D) -> void:
+	Events.player_on_safe_zone = true
+
+
+func _on_dust_storm_body_exited(body: Node2D) -> void:
+	Events.player_on_safe_zone = false

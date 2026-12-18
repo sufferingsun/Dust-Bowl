@@ -27,7 +27,7 @@ func _ready() -> void:
 	ui_menu.top_level = true 
 
 func _input(event: InputEvent) -> void:
-	if event.is_action_pressed(\"Toggle_menu\"):
+	if event.is_action_pressed(\"Toggle_menu\") && Events.can_use_ui == true:
 		ui_menu.visible = !ui_menu.visible
 
 func _process(delta: float) -> void:
@@ -88,6 +88,7 @@ mouse_filter = 2
 script = ExtResource("7_aovaa")
 
 [node name="Sprite2D" type="Sprite2D" parent="Ui/SmalParameyersUI" unique_id=1512991626]
+visible = false
 oversampling_with_scale = 1
 position = Vector2(576.4805, 322.0086)
 rotation = 1.5683259

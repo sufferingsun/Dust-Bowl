@@ -13,6 +13,7 @@ grow_vertical = 2
 script = ExtResource("1_xm6ii")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1512991626]
+visible = false
 position = Vector2(575.60406, 324.07837)
 rotation = 1.5683259
 scale = Vector2(0.36871228, 0.46506456)

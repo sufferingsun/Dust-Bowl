@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://enrp24mr7k5h"]
+
+[ext_resource type="Texture2D" uid="uid://6f8hivomvsa1" path="res://assets/Ui/Menu.png" id="1_ebu00"]
+[ext_resource type="Script" uid="uid://rvymhy1qu0bg" path="res://scripts/world_work/letter.gd" id="1_xqotq"]
+[ext_resource type="Texture2D" uid="uid://di6wdjxm7kf3h" path="res://assets/Ui/buttons.png" id="3_jjla8"]
+[ext_resource type="Texture2D" uid="uid://bc1vsfitld5ed" path="res://assets/Ui/buttons_p.png" id="4_rfn70"]
+
+[node name="Letter" type="Control" unique_id=1702284213]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xqotq")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=51047085]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("1_ebu00")
+expand_mode = 1
+
+[node name="Label" type="RichTextLabel" parent="." unique_id=327415935]
+layout_mode = 0
+offset_left = 160.0
+offset_top = 96.0
+offset_right = 992.0
+offset_bottom = 464.0
+text = "		Милый Робби, как же я скучаю по тебе.
+		Все последние дни похожи один на другой. На улице продолжает бушевать эта буря, поэтому я уже третьи сутки сижу безвылазно дома. По радио передавали, что окно в погоде будет завтра. Так говорили вчера, и позавчера, и ещё раньше. Я уже не верю этим лживым синоптикам.
+		Которую ночь мне снится один и тот же сон. В начале кромешная тьма, как всегда бывает во снах, когда есть ещё связь с реальностью. Потом начинают появляться видения, смешанные с воспоминаниями. Эта часть сна всегда разная. Сегодня мне виделась Герда. Ты же помнишь её, Робби? Конечно помнишь. Её потерянный взгляд... Моя главная вина и стыд. А потом я увидела тебя, мой милый, ты куда-то уходил. Мне казалось, что от меня уходил. Всë дальше и дальше. Я никогда не хотела, чтобы так закончилось, чтобы мы разошлись не попрощавшись. Робби, обещай мне, что ты меня предупредишь, если захочешь окончательно уйти от меня! Я не обижусь, ты же меня знаешь. Просто хотелось бы прожить без этих пустых надежд. 
+		Во сне ты уходил всë дальше и дальше, и конечно я побежала за тобой. Тогда мне это казалось самым логичным. Сейчас я уже сомневаюсь. Мне казалось, что я смотрю на тебя и своими глазами, и чем-то сверху. Мы были двумя точками, одна из которых отдалясь всë дальше от другой. Милый, я так хотела к тебе суметь добежать, но идти становилось всë сложнее. Мои ноги стали уходить под землю. В сухую, серую пыль. Она была везде. Я чувствовала еë в своих сапогах, в своей блузе, в своëм горле, в своих глазах. Ты начал исчезать в этой пыли, да и я сама тонула. Милый, это было так страшно, милый. Каждую ночь страшно. Эта буря меня не щадит.
+Я ведь в первые дни пыталась выбраться на улицу, но я тут же вдохнула столько пыли, что пришлось кашлять весь оставшийся день. 
+		Я не знаю зачем я пишу тебе о таких ужасах, но, как я уже говорила, за все эти дни без тебя ничего особенного не происходит. Только эти сны. Я так скучаю по тебе, милый, надеюсь мы вскоре встретимся и мне прекратят сниться эти ужасные вещи. Ещё и эта буря...
+		Тоскую, твоя Гретта."
+
+[node name="Button" type="TextureButton" parent="." unique_id=1282375527]
+layout_mode = 0
+offset_left = 465.0
+offset_top = 480.0
+offset_right = 685.0
+offset_bottom = 544.0
+texture_normal = ExtResource("3_jjla8")
+texture_pressed = ExtResource("4_rfn70")
+texture_hover = ExtResource("4_rfn70")
+texture_disabled = ExtResource("3_jjla8")
+texture_focused = ExtResource("4_rfn70")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Button" unique_id=1680219094]
+layout_mode = 0
+offset_left = 79.0
+offset_top = 18.0
+offset_right = 144.0
+offset_bottom = 41.0
+text = "Играть"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

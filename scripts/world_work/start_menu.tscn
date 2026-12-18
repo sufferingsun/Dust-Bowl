@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://db2ro8j7vt1sh"]
+
+[ext_resource type="Texture2D" uid="uid://6f8hivomvsa1" path="res://assets/Ui/Menu.png" id="1_docr6"]
+[ext_resource type="Script" uid="uid://iqsms2qf11ws" path="res://scripts/world_work/start_menu.gd" id="1_vcwhb"]
+[ext_resource type="Texture2D" uid="uid://di6wdjxm7kf3h" path="res://assets/Ui/buttons.png" id="2_vcwhb"]
+[ext_resource type="Texture2D" uid="uid://bc1vsfitld5ed" path="res://assets/Ui/buttons_p.png" id="3_qlq0w"]
+
+[node name="StartMenu" type="Control" unique_id=348460335]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vcwhb")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1006334774]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("1_docr6")
+expand_mode = 1
+
+[node name="Label" type="RichTextLabel" parent="." unique_id=811321345]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 136.0
+offset_right = 1016.0
+offset_bottom = 480.0
+text = "	Dust Bowl - игра про выживание. Ходите по локации, собирайте предметы и следите за потребностями персонажа.
+	Кнопки:
+	~ WASD - передвижение.
+	~ P - просмотр потребностей персонажа.
+	~ Tab - открыть инвентарь. Чтобы просмотреть локальный инвентарь объектов на локации, наведитесь на них и нажмите на Tab.
+	~ ПКМ - перемещение предметов в инвентаре. При наведении на предмет такого же типа, можно их стакнуть.
+	~ ЛКМ - разделение стаков предметов.
+	~ E и наведение на предмет - использование предмета. Предметы влияют на потребности персонажа. Читайте описание предметов, чтобы примерно понять, что они могут сделать. Предметы можно использовать только в инвентаре персонажа.
+"
+
+[node name="Button" type="TextureButton" parent="." unique_id=587388786]
+layout_mode = 0
+offset_left = 465.0
+offset_top = 464.0
+offset_right = 685.0
+offset_bottom = 528.0
+texture_normal = ExtResource("2_vcwhb")
+texture_pressed = ExtResource("3_qlq0w")
+texture_hover = ExtResource("3_qlq0w")
+texture_disabled = ExtResource("2_vcwhb")
+texture_focused = ExtResource("3_qlq0w")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Button" unique_id=1730857635]
+layout_mode = 0
+offset_left = 38.0
+offset_top = 21.0
+offset_right = 186.0
+offset_bottom = 44.0
+text = "Перейти к письму"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

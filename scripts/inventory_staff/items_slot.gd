@@ -1,4 +1,4 @@
-extends ColorRect
+extends TextureRect
 
 @onready var item_icon = %ItemIcon
 @onready var item_quantity = %LabelQuantity
